@@ -1,0 +1,578 @@
+[
+  {
+    "seed": 14700001,
+    "hard": false,
+    "quick": "clear",
+    "deep": "clear",
+    "decisions": 2292,
+    "reviews": 4,
+    "overrides": 1
+  },
+  {
+    "seed": 14700002,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 89,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700003,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 112,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700004,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 20,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700005,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 95,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700006,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 45,
+    "reviews": 1,
+    "overrides": 1
+  },
+  {
+    "seed": 14700007,
+    "hard": false,
+    "quick": "clear",
+    "deep": "clear",
+    "decisions": 2394,
+    "reviews": 4,
+    "overrides": 0
+  },
+  {
+    "seed": 14700008,
+    "hard": false,
+    "quick": "clear",
+    "deep": "clear",
+    "decisions": 1660,
+    "reviews": 4,
+    "overrides": 0
+  },
+  {
+    "seed": 14700009,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 176,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700010,
+    "hard": false,
+    "quick": "clear",
+    "deep": "loss",
+    "decisions": 640,
+    "reviews": 4,
+    "overrides": 1
+  },
+  {
+    "seed": 14700011,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 92,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700012,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 27,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700013,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 215,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700014,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 136,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700015,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 45,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700016,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 47,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700017,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 46,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700018,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 125,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700019,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 179,
+    "reviews": 2,
+    "overrides": 2
+  },
+  {
+    "seed": 14700020,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 62,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700021,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 221,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700022,
+    "hard": false,
+    "quick": "clear",
+    "deep": "clear",
+    "decisions": 3465,
+    "reviews": 4,
+    "overrides": 0
+  },
+  {
+    "seed": 14700023,
+    "hard": false,
+    "quick": "trip",
+    "deep": "trip",
+    "decisions": 431,
+    "reviews": 3,
+    "overrides": 0
+  },
+  {
+    "seed": 14700024,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 51,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700025,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 52,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700026,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 141,
+    "reviews": 2,
+    "overrides": 1
+  },
+  {
+    "seed": 14700027,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 222,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700028,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 112,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 14700029,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 98,
+    "reviews": 2,
+    "overrides": 1
+  },
+  {
+    "seed": 14700030,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 262,
+    "reviews": 3,
+    "overrides": 1
+  },
+  {
+    "seed": 14700031,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 40,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 14700032,
+    "hard": false,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 79,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700001,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 112,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700002,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 139,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700003,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 118,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700004,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 320,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700005,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 103,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700006,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 51,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700007,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 261,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700008,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 57,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700009,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 203,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700010,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 101,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700011,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 10,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700012,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 242,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700013,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 28,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700014,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 283,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700015,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 87,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700016,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 98,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700017,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 27,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700018,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 100,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700019,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 66,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700020,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 49,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700021,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 117,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700022,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 97,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700023,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 129,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700024,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 175,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700025,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 118,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700026,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 286,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700027,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 233,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700028,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 13,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700029,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 87,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700030,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 44,
+    "reviews": 1,
+    "overrides": 0
+  },
+  {
+    "seed": 15700031,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 187,
+    "reviews": 2,
+    "overrides": 0
+  },
+  {
+    "seed": 15700032,
+    "hard": true,
+    "quick": "loss",
+    "deep": "loss",
+    "decisions": 26,
+    "reviews": 1,
+    "overrides": 0
+  }
+]

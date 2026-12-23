@@ -1,0 +1,88 @@
+[
+  {
+    "hard": false,
+    "n": 1000,
+    "start": 12700001,
+    "stats": [
+      {
+        "delay": 3,
+        "clear": 99,
+        "reach2": 773,
+        "reach3": 368,
+        "reach4": 154,
+        "cut": 5,
+        "wins": 7713,
+        "tie": 1260,
+        "recover": 0,
+        "regress": 0
+      },
+      {
+        "delay": 12,
+        "clear": 432,
+        "reach2": 671,
+        "reach3": 656,
+        "reach4": 539,
+        "cut": 17,
+        "wins": 21925,
+        "tie": 1629,
+        "recover": 363,
+        "regress": 30
+      },
+      {
+        "delay": 18,
+        "clear": 457,
+        "reach2": 671,
+        "reach3": 660,
+        "reach4": 569,
+        "cut": 23,
+        "wins": 25708,
+        "tie": 1592,
+        "recover": 379,
+        "regress": 21
+      }
+    ]
+  },
+  {
+    "hard": true,
+    "n": 1000,
+    "start": 13700001,
+    "stats": [
+      {
+        "delay": 3,
+        "clear": 1,
+        "reach2": 520,
+        "reach3": 70,
+        "reach4": 2,
+        "cut": 0,
+        "wins": 2811,
+        "tie": 1174,
+        "recover": 0,
+        "regress": 0
+      },
+      {
+        "delay": 12,
+        "clear": 13,
+        "reach2": 338,
+        "reach3": 278,
+        "reach4": 97,
+        "cut": 5,
+        "wins": 8672,
+        "tie": 1495,
+        "recover": 12,
+        "regress": 0
+      },
+      {
+        "delay": 18,
+        "clear": 20,
+        "reach2": 332,
+        "reach3": 284,
+        "reach4": 131,
+        "cut": 10,
+        "wins": 11309,
+        "tie": 1545,
+        "recover": 20,
+        "regress": 1
+      }
+    ]
+  }
+]

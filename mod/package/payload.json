@@ -1,0 +1,8 @@
+{
+  "dgr_bridge/Dgr.InProcessHost.deps.json": "b02fdd31c55ffa5a4a0e026acca11cf40d74639ed5cc69c48645db4788a69a12",
+  "dgr_bridge/Dgr.InProcessHost.dll": "861c97cd80d0bba0f583c49572525f178d8396fe52b886b424e978395fe34120",
+  "dgr_bridge/Dgr.InProcessHost.runtimeconfig.json": "f50d026163a7f892de90c429457bd41131f1c0fa5c98d7b8b7464139507f0cb4",
+  "dgr_bridge/Dgr.Solver.dll": "8e56eb8f413b23b3727b9d2fe6727d5f85319731b27ceb0bf6ecfd94ae9270d7",
+  "dgr_bridge/Dgr.Ue5Probe.dll": "1cd5e7ed99598ef8dd02cc4fd69e883d184c9a455137044164ef72bf09b794b4",
+  "version.dll": "4a251b1d28fe356b8f8d64b6bfdbccada488c6f6385f4c4f2a27b6df26ef2e9f"
+}

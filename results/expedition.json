@@ -1,0 +1,380 @@
+[
+  {
+    "config": {
+      "delay": 3,
+      "hard": false,
+      "tip": false,
+      "peak": false,
+      "half": false,
+      "water": true,
+      "tieXP": true,
+      "trip": 0.5,
+      "coin": 0.5,
+      "ending": 10,
+      "condition": "standard",
+      "freeIce": false
+    },
+    "start": 7700001,
+    "n": 2500,
+    "results": [
+      {
+        "name": "short",
+        "clear": 2,
+        "loss": 2495,
+        "trip": 3,
+        "limit": 0,
+        "collapse": 0,
+        "reach": [
+          2500,
+          2085,
+          472,
+          33
+        ],
+        "withTip": 55,
+        "withFragment": 33,
+        "firstCandle": 1370,
+        "livesSpent": 890,
+        "ties": 1044,
+        "choices": 398845,
+        "barVisits": 13741,
+        "peak": 33,
+        "shortest": {
+          "seed": 7701080,
+          "choices": 1258,
+          "clears": 18
+        },
+        "vsFirst": {
+          "rescued": 0,
+          "regressed": 0,
+          "delta": 0,
+          "paired95": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "targeted",
+        "clear": 154,
+        "loss": 2319,
+        "trip": 18,
+        "limit": 9,
+        "collapse": 0,
+        "reach": [
+          2500,
+          2076,
+          674,
+          225
+        ],
+        "withTip": 306,
+        "withFragment": 226,
+        "firstCandle": 1362,
+        "livesSpent": 1336,
+        "ties": 1064,
+        "choices": 912991,
+        "barVisits": 18959,
+        "peak": 52,
+        "shortest": {
+          "seed": 7700810,
+          "choices": 1317,
+          "clears": 18
+        },
+        "vsFirst": {
+          "rescued": 154,
+          "regressed": 2,
+          "delta": 0.0608,
+          "paired95": [
+            0.05130041959234153,
+            0.07029958040765846
+          ]
+        }
+      },
+      {
+        "name": "growth",
+        "clear": 251,
+        "loss": 2205,
+        "trip": 32,
+        "limit": 12,
+        "collapse": 0,
+        "reach": [
+          2500,
+          1948,
+          944,
+          373
+        ],
+        "withTip": 480,
+        "withFragment": 373,
+        "firstCandle": 1741,
+        "livesSpent": 2131,
+        "ties": 3119,
+        "choices": 1285135,
+        "barVisits": 23128,
+        "peak": 52,
+        "shortest": {
+          "seed": 7700515,
+          "choices": 1077,
+          "clears": 13
+        },
+        "vsFirst": {
+          "rescued": 251,
+          "regressed": 2,
+          "delta": 0.0996,
+          "paired95": [
+            0.0877543095815315,
+            0.11144569041846848
+          ]
+        }
+      }
+    ],
+    "growthVsTarget": {
+      "rescued": 213,
+      "regressed": 116,
+      "delta": 0.0388,
+      "paired95": [
+        0.024658270965740033,
+        0.05294172903425997
+      ]
+    }
+  },
+  {
+    "config": {
+      "delay": 3,
+      "hard": true,
+      "tip": false,
+      "peak": false,
+      "half": false,
+      "water": true,
+      "tieXP": true,
+      "trip": 0.5,
+      "coin": 0.5,
+      "ending": 10,
+      "condition": "standard",
+      "freeIce": false
+    },
+    "start": 8700001,
+    "n": 5000,
+    "results": [
+      {
+        "name": "short",
+        "clear": 0,
+        "loss": 4998,
+        "trip": 2,
+        "limit": 0,
+        "collapse": 0,
+        "reach": [
+          5000,
+          2696,
+          44,
+          0
+        ],
+        "withTip": 0,
+        "withFragment": 0,
+        "firstCandle": 1309,
+        "livesSpent": 373,
+        "ties": 1664,
+        "choices": 437033,
+        "barVisits": 17899,
+        "peak": 8,
+        "vsFirst": {
+          "rescued": 0,
+          "regressed": 0,
+          "delta": 0,
+          "paired95": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "targeted",
+        "clear": 0,
+        "loss": 4996,
+        "trip": 4,
+        "limit": 0,
+        "collapse": 0,
+        "reach": [
+          5000,
+          2804,
+          146,
+          3
+        ],
+        "withTip": 17,
+        "withFragment": 3,
+        "firstCandle": 1435,
+        "livesSpent": 504,
+        "ties": 1705,
+        "choices": 579815,
+        "barVisits": 18870,
+        "peak": 26,
+        "vsFirst": {
+          "rescued": 0,
+          "regressed": 0,
+          "delta": 0,
+          "paired95": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "growth",
+        "clear": 2,
+        "loss": 4987,
+        "trip": 11,
+        "limit": 0,
+        "collapse": 0,
+        "reach": [
+          5000,
+          2611,
+          298,
+          18
+        ],
+        "withTip": 41,
+        "withFragment": 18,
+        "firstCandle": 2464,
+        "livesSpent": 1487,
+        "ties": 5921,
+        "choices": 794674,
+        "barVisits": 20405,
+        "peak": 33,
+        "shortest": {
+          "seed": 8702409,
+          "choices": 2669,
+          "clears": 21
+        },
+        "vsFirst": {
+          "rescued": 2,
+          "regressed": 0,
+          "delta": 0.0004,
+          "paired95": [
+            -0.00015431626541571088,
+            0.0009543162654157109
+          ]
+        }
+      }
+    ],
+    "growthVsTarget": {
+      "rescued": 2,
+      "regressed": 0,
+      "delta": 0.0004,
+      "paired95": [
+        -0.00015431626541571088,
+        0.0009543162654157109
+      ]
+    }
+  },
+  {
+    "config": {
+      "delay": 3,
+      "hard": false,
+      "tip": false,
+      "peak": false,
+      "half": false,
+      "water": true,
+      "tieXP": false,
+      "trip": 0.5,
+      "coin": 0.5,
+      "ending": 10,
+      "condition": "standard",
+      "freeIce": false
+    },
+    "start": 9700001,
+    "n": 1000,
+    "results": [
+      {
+        "name": "targeted",
+        "clear": 40,
+        "loss": 954,
+        "trip": 4,
+        "limit": 2,
+        "collapse": 0,
+        "reach": [
+          1000,
+          850,
+          221,
+          65
+        ],
+        "withTip": 87,
+        "withFragment": 65,
+        "firstCandle": 445,
+        "livesSpent": 402,
+        "ties": 403,
+        "choices": 284590,
+        "barVisits": 6625,
+        "peak": 49,
+        "shortest": {
+          "seed": 9701000,
+          "choices": 1063,
+          "clears": 13
+        },
+        "vsFirst": {
+          "rescued": 0,
+          "regressed": 0,
+          "delta": 0,
+          "paired95": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "growthVsTarget": null
+  },
+  {
+    "config": {
+      "delay": 3,
+      "hard": false,
+      "tip": true,
+      "peak": false,
+      "half": false,
+      "water": true,
+      "tieXP": true,
+      "trip": 0.5,
+      "coin": 0.5,
+      "ending": 10,
+      "condition": "standard",
+      "freeIce": false
+    },
+    "start": 10700001,
+    "n": 1000,
+    "results": [
+      {
+        "name": "growth",
+        "clear": 37,
+        "loss": 954,
+        "trip": 8,
+        "limit": 1,
+        "collapse": 0,
+        "reach": [
+          1000,
+          781,
+          308,
+          131
+        ],
+        "withTip": 1000,
+        "withFragment": 262,
+        "firstCandle": 660,
+        "livesSpent": 653,
+        "ties": 1167,
+        "choices": 294502,
+        "barVisits": 6616,
+        "peak": 49,
+        "shortest": {
+          "seed": 10700311,
+          "choices": 902,
+          "clears": 12
+        },
+        "vsFirst": {
+          "rescued": 0,
+          "regressed": 0,
+          "delta": 0,
+          "paired95": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "growthVsTarget": null
+  }
+]

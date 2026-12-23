@@ -1,0 +1,23 @@
+{
+  "name": "dionysus-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npm run demo",
+    "demo": "npm run build && electron demo.js",
+    "live": "npm run build && env -u ELECTRON_RUN_AS_NODE L0_FOLLOW=1 electron --ozone-platform=x11 --use-angle=swiftshader .",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "dependencies": {
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@ikijs/engine": "0.16.0",
+    "@ikijs/format": "0.15.0",
+    "electron": "45.7.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0"
+  }
+}

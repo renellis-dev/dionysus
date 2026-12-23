@@ -1,0 +1,7 @@
+node_modules/
+app/.build/
+app/.cache/
+dist/
+*.log
+mod/src/**/bin/
+mod/src/**/obj/

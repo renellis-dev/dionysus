@@ -1,0 +1,1195 @@
+{
+  "index": "00c693216ea657fa7c85bc3e63359ff469732ec37c39747533037f641e71d212",
+  "items": [
+    {
+      "key": "Blessed01",
+      "cat": "Common",
+      "family": "Blessed",
+      "rank": 1,
+      "cost": 50,
+      "offset": -3,
+      "extra": 1
+    },
+    {
+      "key": "Drunkard01",
+      "cat": "Common",
+      "family": "Drunkard",
+      "rank": 1,
+      "cost": 50,
+      "cap": 6
+    },
+    {
+      "key": "Envy05",
+      "cat": "Common",
+      "family": "Envy",
+      "rank": 5,
+      "cost": 50,
+      "parent": "ENVY04",
+      "drink": 100,
+      "mult": 2
+    },
+    {
+      "key": "Gluttony05",
+      "cat": "Common",
+      "family": "Gluttony",
+      "rank": 5,
+      "cost": 50,
+      "parent": "GLUTTONY04",
+      "drink": 110,
+      "mult": 2
+    },
+    {
+      "key": "Greed05",
+      "cat": "Common",
+      "family": "Greed",
+      "rank": 5,
+      "cost": 50,
+      "parent": "GREED04",
+      "drink": 90,
+      "mult": 2
+    },
+    {
+      "key": "Lust05",
+      "cat": "Common",
+      "family": "Lust",
+      "rank": 5,
+      "cost": 50,
+      "parent": "LUST04",
+      "tip": "LustSoul",
+      "drink": 70,
+      "mult": 2
+    },
+    {
+      "key": "Miser01",
+      "cat": "Common",
+      "family": "Miser",
+      "rank": 1,
+      "cost": 50,
+      "mult": 2
+    },
+    {
+      "key": "Pride05",
+      "cat": "Common",
+      "family": "Pride",
+      "rank": 5,
+      "cost": 50,
+      "parent": "PRIDE04",
+      "drink": 50,
+      "mult": 2
+    },
+    {
+      "key": "Rejection01",
+      "cat": "Common",
+      "family": "Rejection",
+      "rank": 1,
+      "cost": 50,
+      "free": 1
+    },
+    {
+      "key": "Sloth05",
+      "cat": "Common",
+      "family": "Sloth",
+      "rank": 5,
+      "cost": 50,
+      "parent": "SLOTH04",
+      "drink": 60,
+      "mult": 2
+    },
+    {
+      "key": "Wrath05",
+      "cat": "Common",
+      "family": "Wrath",
+      "rank": 5,
+      "cost": 50,
+      "parent": "WRATH04",
+      "drink": 80,
+      "mult": 2
+    },
+    {
+      "key": "Gold01",
+      "cat": "Special",
+      "family": "Gold",
+      "rank": 1,
+      "cost": 0,
+      "needWins": 3,
+      "hand": 1,
+      "chapter": 2
+    },
+    {
+      "key": "Silver01",
+      "cat": "Special",
+      "family": "Silver",
+      "rank": 1,
+      "cost": 0,
+      "needWins": 3,
+      "hand": 1,
+      "chapter": 1
+    },
+    {
+      "key": "Charity01",
+      "cat": "Unique",
+      "family": "Charity",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "cap": 5
+    },
+    {
+      "key": "Courage01",
+      "cat": "Unique",
+      "family": "Courage",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 5,
+      "cap": 5
+    },
+    {
+      "key": "Dareka01",
+      "cat": "Unique",
+      "family": "Dareka",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Dareka",
+      "cardIds": [
+        1,
+        2,
+        3
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Dareka02",
+      "cat": "Unique",
+      "family": "Dareka",
+      "rank": 2,
+      "cost": 50,
+      "weight": 10,
+      "series": "Dareka",
+      "parent": "DAREKA01",
+      "cardIds": [
+        1,
+        2,
+        3
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Dareka03",
+      "cat": "Unique",
+      "family": "Dareka",
+      "rank": 3,
+      "cost": 50,
+      "weight": 10,
+      "series": "Dareka",
+      "parent": "DAREKA02",
+      "cardIds": [
+        1,
+        2,
+        3
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Envy01",
+      "cat": "Unique",
+      "family": "Envy",
+      "rank": 1,
+      "cost": 50,
+      "weight": 5,
+      "series": "Envy",
+      "minSpecial": 4,
+      "drink": 100
+    },
+    {
+      "key": "Envy02",
+      "cat": "Unique",
+      "family": "Envy",
+      "rank": 2,
+      "cost": 50,
+      "weight": 5,
+      "series": "Envy",
+      "parent": "ENVY01",
+      "cardIds": [
+        10
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Envy03",
+      "cat": "Unique",
+      "family": "Envy",
+      "rank": 3,
+      "cost": 50,
+      "weight": 5,
+      "series": "Envy",
+      "parent": "ENVY02",
+      "cardIds": [
+        10
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Envy04",
+      "cat": "Unique",
+      "family": "Envy",
+      "rank": 4,
+      "cost": 50,
+      "weight": 5,
+      "series": "Envy",
+      "parent": "ENVY03",
+      "cardIds": [
+        10
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Faith01",
+      "cat": "Unique",
+      "family": "Faith",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 3,
+      "cap": 5
+    },
+    {
+      "key": "Gluttony01",
+      "cat": "Unique",
+      "family": "Gluttony",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Gluttony",
+      "drink": 110
+    },
+    {
+      "key": "Gluttony02",
+      "cat": "Unique",
+      "family": "Gluttony",
+      "rank": 2,
+      "cost": 50,
+      "weight": 10,
+      "series": "Gluttony",
+      "parent": "GLUTTONY01",
+      "cardIds": [
+        7
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Gluttony03",
+      "cat": "Unique",
+      "family": "Gluttony",
+      "rank": 3,
+      "cost": 50,
+      "weight": 10,
+      "series": "Gluttony",
+      "parent": "GLUTTONY02",
+      "cardIds": [
+        7
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Gluttony04",
+      "cat": "Unique",
+      "family": "Gluttony",
+      "rank": 4,
+      "cost": 50,
+      "weight": 10,
+      "series": "Gluttony",
+      "parent": "GLUTTONY03",
+      "cardIds": [
+        7
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Greed01",
+      "cat": "Unique",
+      "family": "Greed",
+      "rank": 1,
+      "cost": 50,
+      "weight": 15,
+      "series": "Greed",
+      "drink": 90
+    },
+    {
+      "key": "Greed02",
+      "cat": "Unique",
+      "family": "Greed",
+      "rank": 2,
+      "cost": 50,
+      "weight": 15,
+      "series": "Greed",
+      "parent": "GREED01",
+      "cardIds": [
+        4
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Greed03",
+      "cat": "Unique",
+      "family": "Greed",
+      "rank": 3,
+      "cost": 50,
+      "weight": 15,
+      "series": "Greed",
+      "parent": "GREED02",
+      "cardIds": [
+        4
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Greed04",
+      "cat": "Unique",
+      "family": "Greed",
+      "rank": 4,
+      "cost": 50,
+      "weight": 15,
+      "series": "Greed",
+      "parent": "GREED03",
+      "cardIds": [
+        4
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Hope01",
+      "cat": "Unique",
+      "family": "Hope",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 2,
+      "cap": 5
+    },
+    {
+      "key": "Ice01",
+      "cat": "Unique",
+      "family": "Ice",
+      "rank": 1,
+      "cost": 10,
+      "loss": 1,
+      "cap": 5,
+      "free": 1
+    },
+    {
+      "key": "Ice02",
+      "cat": "Unique",
+      "family": "Ice",
+      "rank": 2,
+      "cost": 10,
+      "loss": 1,
+      "parent": "ICE01",
+      "cap": 8,
+      "free": 1
+    },
+    {
+      "key": "Ice03",
+      "cat": "Unique",
+      "family": "Ice",
+      "rank": 3,
+      "cost": 10,
+      "loss": 1,
+      "parent": "ICE02",
+      "cap": 12,
+      "free": 1
+    },
+    {
+      "key": "Justice01",
+      "cat": "Unique",
+      "family": "Justice",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 4,
+      "cap": 5
+    },
+    {
+      "key": "Lust01",
+      "cat": "Unique",
+      "family": "Lust",
+      "rank": 1,
+      "cost": 50,
+      "weight": 5,
+      "series": "Lust",
+      "tip": "LustSoul",
+      "drink": 70
+    },
+    {
+      "key": "Lust02",
+      "cat": "Unique",
+      "family": "Lust",
+      "rank": 2,
+      "cost": 50,
+      "weight": 5,
+      "series": "Lust",
+      "parent": "LUST01",
+      "tip": "LustSoul",
+      "cardIds": [
+        9
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Lust03",
+      "cat": "Unique",
+      "family": "Lust",
+      "rank": 3,
+      "cost": 50,
+      "weight": 5,
+      "series": "Lust",
+      "parent": "LUST02",
+      "tip": "LustSoul",
+      "cardIds": [
+        9
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Lust04",
+      "cat": "Unique",
+      "family": "Lust",
+      "rank": 4,
+      "cost": 50,
+      "weight": 5,
+      "series": "Lust",
+      "parent": "LUST03",
+      "tip": "LustSoul",
+      "cardIds": [
+        9
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Order01",
+      "cat": "Unique",
+      "family": "Order",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 5,
+      "cap": 5
+    },
+    {
+      "key": "Pride01",
+      "cat": "Unique",
+      "family": "Pride",
+      "rank": 1,
+      "cost": 50,
+      "weight": 15,
+      "series": "Pride",
+      "drink": 50
+    },
+    {
+      "key": "Pride02",
+      "cat": "Unique",
+      "family": "Pride",
+      "rank": 2,
+      "cost": 50,
+      "weight": 15,
+      "series": "Pride",
+      "parent": "PRIDE01",
+      "cardIds": [
+        8
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Pride03",
+      "cat": "Unique",
+      "family": "Pride",
+      "rank": 3,
+      "cost": 50,
+      "weight": 15,
+      "series": "Pride",
+      "parent": "PRIDE02",
+      "cardIds": [
+        8
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Pride04",
+      "cat": "Unique",
+      "family": "Pride",
+      "rank": 4,
+      "cost": 50,
+      "weight": 15,
+      "series": "Pride",
+      "parent": "PRIDE03",
+      "cardIds": [
+        8
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Prudence01",
+      "cat": "Unique",
+      "family": "Prudence",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Virtue",
+      "minLevel": 4,
+      "cap": 5
+    },
+    {
+      "key": "Sloth01",
+      "cat": "Unique",
+      "family": "Sloth",
+      "rank": 1,
+      "cost": 50,
+      "weight": 10,
+      "series": "Sloth",
+      "drink": 60
+    },
+    {
+      "key": "Sloth02",
+      "cat": "Unique",
+      "family": "Sloth",
+      "rank": 2,
+      "cost": 50,
+      "weight": 10,
+      "series": "Sloth",
+      "parent": "SLOTH01",
+      "cardIds": [
+        5
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Sloth03",
+      "cat": "Unique",
+      "family": "Sloth",
+      "rank": 3,
+      "cost": 50,
+      "weight": 10,
+      "series": "Sloth",
+      "parent": "SLOTH02",
+      "cardIds": [
+        5
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Sloth04",
+      "cat": "Unique",
+      "family": "Sloth",
+      "rank": 4,
+      "cost": 50,
+      "weight": 10,
+      "series": "Sloth",
+      "parent": "SLOTH03",
+      "cardIds": [
+        5
+      ],
+      "cardRank": 4
+    },
+    {
+      "key": "Wrath01",
+      "cat": "Unique",
+      "family": "Wrath",
+      "rank": 1,
+      "cost": 50,
+      "weight": 20,
+      "series": "Wrath",
+      "drink": 80
+    },
+    {
+      "key": "Wrath02",
+      "cat": "Unique",
+      "family": "Wrath",
+      "rank": 2,
+      "cost": 50,
+      "weight": 20,
+      "series": "Wrath",
+      "parent": "WRATH01",
+      "cardIds": [
+        6
+      ],
+      "cardRank": 2
+    },
+    {
+      "key": "Wrath03",
+      "cat": "Unique",
+      "family": "Wrath",
+      "rank": 3,
+      "cost": 50,
+      "weight": 20,
+      "series": "Wrath",
+      "parent": "WRATH02",
+      "cardIds": [
+        6
+      ],
+      "cardRank": 3
+    },
+    {
+      "key": "Wrath04",
+      "cat": "Unique",
+      "family": "Wrath",
+      "rank": 4,
+      "cost": 50,
+      "weight": 20,
+      "series": "Wrath",
+      "parent": "WRATH03",
+      "cardIds": [
+        6
+      ],
+      "cardRank": 4
+    }
+  ],
+  "assets": {
+    "DA_Soul_Common_Blessed01": {
+      "i": 4015,
+      "offset": 156401952,
+      "size": 611,
+      "codec": 1,
+      "head": 928,
+      "pos": 928,
+      "length": 334,
+      "sha256": "63cb476cab5c35c32e5a2cbb756344accfc32595972b44dd037ecbbbbf7372f7"
+    },
+    "DA_Soul_Common_Drunkard01": {
+      "i": 2957,
+      "offset": 141484032,
+      "size": 888,
+      "codec": 0,
+      "head": 632,
+      "pos": 632,
+      "length": 252,
+      "sha256": "a22dabb1009dbd68b3b10afd7f93451727e0c1a04815d057462032f32ac47a35"
+    },
+    "DA_Soul_Common_Envy05": {
+      "i": 5351,
+      "offset": 123602944,
+      "size": 592,
+      "codec": 1,
+      "head": 808,
+      "pos": 808,
+      "length": 278,
+      "sha256": "012b0b9354695cc6fc53e140a5de2897ae1a1680da5afd61cb50247d29f04cd9"
+    },
+    "DA_Soul_Common_Gluttony05": {
+      "i": 456,
+      "offset": 105802208,
+      "size": 603,
+      "codec": 1,
+      "head": 824,
+      "pos": 824,
+      "length": 294,
+      "sha256": "64506470358ba4bc8bf094f1ffe8955048ff0b5e27420e4c33833d741acf474e"
+    },
+    "DA_Soul_Common_Greed05": {
+      "i": 789,
+      "offset": 145178624,
+      "size": 593,
+      "codec": 1,
+      "head": 816,
+      "pos": 816,
+      "length": 282,
+      "sha256": "69874bcff2ee370d849d5638e50218b84326b706a783af5f8cad8788f228aebb"
+    },
+    "DA_Soul_Common_Lust05": {
+      "i": 3577,
+      "offset": 128160656,
+      "size": 611,
+      "codec": 1,
+      "head": 832,
+      "pos": 832,
+      "length": 286,
+      "sha256": "68b251e5d908edfafaedf9f17f0ebaff9996a25b7083290eabe1d49540da6695"
+    },
+    "DA_Soul_Common_Miser01": {
+      "i": 2413,
+      "offset": 134273168,
+      "size": 868,
+      "codec": 0,
+      "head": 624,
+      "pos": 624,
+      "length": 240,
+      "sha256": "b2c0cb6a643573305ca42f5456fabe45b54e6a5c1182804c3910de54ff2d46dc"
+    },
+    "DA_Soul_Common_Pride05": {
+      "i": 2702,
+      "offset": 141484928,
+      "size": 592,
+      "codec": 1,
+      "head": 816,
+      "pos": 816,
+      "length": 282,
+      "sha256": "7e6f1695ec674c2e55f2bcca839bba2bb1c0999e4e74e9b483775e8db7da21f4"
+    },
+    "DA_Soul_Common_Rejection01": {
+      "i": 2561,
+      "offset": 130947120,
+      "size": 900,
+      "codec": 0,
+      "head": 640,
+      "pos": 640,
+      "length": 256,
+      "sha256": "63a6350459cfd8d6f190134fda901dfbac545f43940b56d464a93e4255e075fb"
+    },
+    "DA_Soul_Common_Sloth05": {
+      "i": 4700,
+      "offset": 147116176,
+      "size": 593,
+      "codec": 1,
+      "head": 816,
+      "pos": 816,
+      "length": 282,
+      "sha256": "e252ef53ba768e3888accb7480fdffcfc96d4f46d35a89da97b0d95c1287e3da"
+    },
+    "DA_Soul_Common_Wrath05": {
+      "i": 4894,
+      "offset": 119695888,
+      "size": 595,
+      "codec": 1,
+      "head": 816,
+      "pos": 816,
+      "length": 282,
+      "sha256": "44f75b42bd220056c9aa3021286c06fe85a19285c54dbac767f1011a9e0cd39d"
+    },
+    "DA_Soul_Special_Gold01": {
+      "i": 3168,
+      "offset": 140309120,
+      "size": 724,
+      "codec": 1,
+      "head": 936,
+      "pos": 936,
+      "length": 392,
+      "sha256": "d249868b5ed4f7b47273b89656e8e116724d505ee691d8aa49a1df3bb3dccd7c"
+    },
+    "DA_Soul_Special_Silver01": {
+      "i": 2870,
+      "offset": 140306432,
+      "size": 727,
+      "codec": 1,
+      "head": 960,
+      "pos": 960,
+      "length": 396,
+      "sha256": "16acdaea5ce88e62962a7388703a5a926c7452aed72c27f183a2ccfead9679c6"
+    },
+    "DA_Soul_Unique_Charity01": {
+      "i": 5856,
+      "offset": 128268288,
+      "size": 975,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 259,
+      "sha256": "f3e79ccde3fc9349e58c854e0552634122c94e4a15381d7a81456f5d93d46e3b"
+    },
+    "DA_Soul_Unique_Courage01": {
+      "i": 5627,
+      "offset": 127043584,
+      "size": 983,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 267,
+      "sha256": "8d54fd54dcbca0db91f79ebe06486641b66c4a9a752709e56e0bf4382f104376"
+    },
+    "DA_Soul_Unique_Dareka01": {
+      "i": 1895,
+      "offset": 143760128,
+      "size": 640,
+      "codec": 1,
+      "head": 1000,
+      "pos": 1000,
+      "length": 319,
+      "sha256": "7256efd52e88ccbc0f82d5e869dbd231cb6163511cae1bb9e4f2cf8fedcb4a5e"
+    },
+    "DA_Soul_Unique_Dareka02": {
+      "i": 4442,
+      "offset": 148634560,
+      "size": 670,
+      "codec": 1,
+      "head": 1032,
+      "pos": 1032,
+      "length": 335,
+      "sha256": "aac386d62e6c6a09b01bd0c3d83016233c832a557d06e8da671f08b76b32d569"
+    },
+    "DA_Soul_Unique_Dareka03": {
+      "i": 373,
+      "offset": 150284640,
+      "size": 669,
+      "codec": 1,
+      "head": 1032,
+      "pos": 1032,
+      "length": 335,
+      "sha256": "bb9a8634ba8671cded78667843f2ac61c499df3b00539d9a08cec1ae7c4c52de"
+    },
+    "DA_Soul_Unique_Envy01": {
+      "i": 5040,
+      "offset": 137407216,
+      "size": 591,
+      "codec": 1,
+      "head": 792,
+      "pos": 792,
+      "length": 275,
+      "sha256": "088fae9268fdd5b13408a1e8f7862f329b9032b546a217a1907cbd50ac0a4da8"
+    },
+    "DA_Soul_Unique_Envy02": {
+      "i": 674,
+      "offset": 141491408,
+      "size": 609,
+      "codec": 1,
+      "head": 840,
+      "pos": 840,
+      "length": 287,
+      "sha256": "37e7873fcd3d95d90ebdaa11042b1ccadece307db0bc435e60325df2c978ff13"
+    },
+    "DA_Soul_Unique_Envy03": {
+      "i": 1787,
+      "offset": 156116992,
+      "size": 615,
+      "codec": 1,
+      "head": 840,
+      "pos": 840,
+      "length": 287,
+      "sha256": "a0c0f239bda65bb956194bef1bae827fad938e1588f86682cb5dee86c687e8b5"
+    },
+    "DA_Soul_Unique_Envy04": {
+      "i": 3328,
+      "offset": 137380960,
+      "size": 613,
+      "codec": 1,
+      "head": 840,
+      "pos": 840,
+      "length": 287,
+      "sha256": "b8684a14185248d02b2d17e7022b75948be132329e38392bd5bcfb412329988c"
+    },
+    "DA_Soul_Unique_Faith01": {
+      "i": 2048,
+      "offset": 145176576,
+      "size": 975,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 259,
+      "sha256": "76b0bf726736fa3b98660da3924fb03233e3e7346550412493a2dc5360feb2dc"
+    },
+    "DA_Soul_Unique_Gluttony01": {
+      "i": 4650,
+      "offset": 121602048,
+      "size": 585,
+      "codec": 1,
+      "head": 808,
+      "pos": 808,
+      "length": 283,
+      "sha256": "6ed8cb1e36810610ac5bd59415aaf85b5a4c254453140a935e4912991b3ccc11"
+    },
+    "DA_Soul_Unique_Gluttony02": {
+      "i": 5561,
+      "offset": 133156864,
+      "size": 617,
+      "codec": 1,
+      "head": 856,
+      "pos": 856,
+      "length": 303,
+      "sha256": "868f3815e91b0e8b951b3e497e8c06fe46fafbed17295c893f05be3ec5fd0597"
+    },
+    "DA_Soul_Unique_Gluttony03": {
+      "i": 654,
+      "offset": 59448688,
+      "size": 621,
+      "codec": 1,
+      "head": 856,
+      "pos": 856,
+      "length": 303,
+      "sha256": "e26b766eabeab1fe9e0a668616b3a89174215e15f4d879c50c71a56cff005e74"
+    },
+    "DA_Soul_Unique_Gluttony04": {
+      "i": 764,
+      "offset": 155460096,
+      "size": 621,
+      "codec": 1,
+      "head": 856,
+      "pos": 856,
+      "length": 303,
+      "sha256": "90d23a6c2e36fecf392abae2e1eb67b0dffbee2adb64519418673afc5e5ae99f"
+    },
+    "DA_Soul_Unique_Greed01": {
+      "i": 4600,
+      "offset": 149736080,
+      "size": 575,
+      "codec": 1,
+      "head": 800,
+      "pos": 800,
+      "length": 271,
+      "sha256": "0f0bb3ac32579d3706e1217abac91e24b66c3b7b82f9f613a788f3a260f91089"
+    },
+    "DA_Soul_Unique_Greed02": {
+      "i": 4917,
+      "offset": 149731328,
+      "size": 614,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "fc692777a2a6904b1e62b94ddd1c820515b9017a0c6f6a3a4df19f95142ae898"
+    },
+    "DA_Soul_Unique_Greed03": {
+      "i": 1804,
+      "offset": 130994176,
+      "size": 614,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "e3fc3e75f26bcf315bd724798d189c3a0dafa608d1542c04a3ebd19dc91f9237"
+    },
+    "DA_Soul_Unique_Greed04": {
+      "i": 2106,
+      "offset": 145153120,
+      "size": 612,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "8256a14f771c9cb9438c53244139eee437edeee0ef030a8e4d73c46c4df8dde9"
+    },
+    "DA_Soul_Unique_Hope01": {
+      "i": 24,
+      "offset": 137396224,
+      "size": 963,
+      "codec": 0,
+      "head": 704,
+      "pos": 704,
+      "length": 255,
+      "sha256": "52ab68b64d676f0ed4a4abd449604a6f60ced3dbf6888fd671fe9d136c644bb9"
+    },
+    "DA_Soul_Unique_Ice01": {
+      "i": 4517,
+      "offset": 119400448,
+      "size": 1001,
+      "codec": 0,
+      "head": 744,
+      "pos": 744,
+      "length": 253,
+      "sha256": "8eadca997c29ed60d776151f610e0944fc1fb0851761b3c49a172e72c25f06b8"
+    },
+    "DA_Soul_Unique_Ice02": {
+      "i": 3793,
+      "offset": 54671456,
+      "size": 599,
+      "codec": 1,
+      "head": 776,
+      "pos": 776,
+      "length": 265,
+      "sha256": "4f1f2ba4094ea41e25c087bc29b6065613ed7d9a7eb6854de4a408abc810ea7d"
+    },
+    "DA_Soul_Unique_Ice03": {
+      "i": 2491,
+      "offset": 143758640,
+      "size": 599,
+      "codec": 1,
+      "head": 776,
+      "pos": 776,
+      "length": 265,
+      "sha256": "96460c10b5b3b20c06ef2e3e798fdc31deaae84694da481f5380e6de84bcc3e6"
+    },
+    "DA_Soul_Unique_Justice01": {
+      "i": 4487,
+      "offset": 155406384,
+      "size": 983,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 267,
+      "sha256": "df142a940d97f4f35a1d31805eaf0b9150101516966559fa038fa70693d1180a"
+    },
+    "DA_Soul_Unique_Lust01": {
+      "i": 3513,
+      "offset": 130949824,
+      "size": 598,
+      "codec": 1,
+      "head": 816,
+      "pos": 816,
+      "length": 279,
+      "sha256": "71e3e11cde332ba3ada117d4ec145822986794dbcd9803673122cf19f8e18930"
+    },
+    "DA_Soul_Unique_Lust02": {
+      "i": 4207,
+      "offset": 126742528,
+      "size": 625,
+      "codec": 1,
+      "head": 864,
+      "pos": 864,
+      "length": 295,
+      "sha256": "bd037b034e8787484cbc8a39e5f3113a9e62d2ebeedc79d7abe0b06463cc37a5"
+    },
+    "DA_Soul_Unique_Lust03": {
+      "i": 1806,
+      "offset": 107366400,
+      "size": 626,
+      "codec": 1,
+      "head": 864,
+      "pos": 864,
+      "length": 295,
+      "sha256": "a1ee897e12fd58a7f5161b95a7c2f1726a20f13398c4538a72af86e5a97360eb"
+    },
+    "DA_Soul_Unique_Lust04": {
+      "i": 1020,
+      "offset": 147542864,
+      "size": 625,
+      "codec": 1,
+      "head": 864,
+      "pos": 864,
+      "length": 295,
+      "sha256": "502e0be6c894bd8f0d0397932d08859843a649b6c68ae9ee214323aef6b150e7"
+    },
+    "DA_Soul_Unique_Order01": {
+      "i": 4639,
+      "offset": 110155840,
+      "size": 975,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 259,
+      "sha256": "29d8f90ada5c6359c31973456666e434901e97863edc2ac51bc2a3216f67bae4"
+    },
+    "DA_Soul_Unique_Pride01": {
+      "i": 4749,
+      "offset": 114132992,
+      "size": 575,
+      "codec": 1,
+      "head": 800,
+      "pos": 800,
+      "length": 271,
+      "sha256": "5071818834fbde0658e591bf27b387de566ad5012cf01359ae0dff3579e29128"
+    },
+    "DA_Soul_Unique_Pride02": {
+      "i": 3066,
+      "offset": 121577968,
+      "size": 613,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "c2078c30794aa6a90a30d7c4e521b507b24971c56f36e2b1a2d0dbfe90996864"
+    },
+    "DA_Soul_Unique_Pride03": {
+      "i": 5791,
+      "offset": 75545936,
+      "size": 613,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "bb132bdbabc7dac04776cfd8d31f91ab88380be670a3e4d6f16ce02a2f90c184"
+    },
+    "DA_Soul_Unique_Pride04": {
+      "i": 972,
+      "offset": 145177552,
+      "size": 613,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "6d3288d3359fd1c9e7d59681e9b84270bb2c573189655ee5a0fe203c7b141356"
+    },
+    "DA_Soul_Unique_Prudence01": {
+      "i": 3202,
+      "offset": 119398976,
+      "size": 995,
+      "codec": 0,
+      "head": 720,
+      "pos": 720,
+      "length": 271,
+      "sha256": "4a682fb4797719c3e26ba403535d79878de91838b5c61e1b55dda429792026f1"
+    },
+    "DA_Soul_Unique_Sloth01": {
+      "i": 4411,
+      "offset": 145146368,
+      "size": 575,
+      "codec": 1,
+      "head": 800,
+      "pos": 800,
+      "length": 271,
+      "sha256": "b1b749fe6e5af90dd91f58ad0001e76026232da4e62c6d19c7f97764244d0456"
+    },
+    "DA_Soul_Unique_Sloth02": {
+      "i": 3555,
+      "offset": 135177552,
+      "size": 612,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "65bcc90c7caafd37fe4a0c1092f87e160259a7a146cdad155c2179270ac91958"
+    },
+    "DA_Soul_Unique_Sloth03": {
+      "i": 5681,
+      "offset": 148635648,
+      "size": 612,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "44cad189efa7b1a639e2c3bff00392684caedb04af71bba2ce4c2674bbf2aa98"
+    },
+    "DA_Soul_Unique_Sloth04": {
+      "i": 2673,
+      "offset": 121478192,
+      "size": 612,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "f685fb32de03c525810379ecefd690b94ee0716e26262b6cd36a5dc2aeed9ef2"
+    },
+    "DA_Soul_Unique_Wrath01": {
+      "i": 2464,
+      "offset": 130992672,
+      "size": 574,
+      "codec": 1,
+      "head": 800,
+      "pos": 800,
+      "length": 271,
+      "sha256": "b656790b0924c1c00730d9c4d17e5d7845dd0b71019e330988d3102f8cd1363e"
+    },
+    "DA_Soul_Unique_Wrath02": {
+      "i": 1414,
+      "offset": 75546624,
+      "size": 611,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "b07a068336e4525d24f2c93148cccea132e243b33255bf207e20bf460d07d233"
+    },
+    "DA_Soul_Unique_Wrath03": {
+      "i": 3504,
+      "offset": 128163184,
+      "size": 611,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "0b731896a3def7c15c061ea080780244a52d4d5c07b9f18d3e5891f1acd68c95"
+    },
+    "DA_Soul_Unique_Wrath04": {
+      "i": 3308,
+      "offset": 155848704,
+      "size": 611,
+      "codec": 1,
+      "head": 848,
+      "pos": 848,
+      "length": 291,
+      "sha256": "4b6e397ec7521e5c4db098282cf761a86974a4b00941e5b839f0cd749f036a9c"
+    }
+  }
+}

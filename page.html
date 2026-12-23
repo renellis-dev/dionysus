@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dionysus · 酒鬼女神的酒诡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#38243966,transparent 60%),#13121b;color:#f8ede3;font:15px/1.55 'Microsoft YaHei UI','PingFang SC',sans-serif;--muted:#c0b4bd;--gold:#ffc880;--line:#423541;--mint:#89e1ce}main{max-width:1130px;padding:24px;margin:auto}header,.row,.line,.top,.pills{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.top,.line{justify-content:space-between}header{padding:5px 0 22px}.logo{font:600 22px Georgia,serif;letter-spacing:3px;color:var(--gold)}.brand{display:flex;align-items:center;gap:14px}.title{font-size:20px;letter-spacing:3px;font-weight:600}.tag{font-size:12px;color:var(--mint);letter-spacing:1px}.panel{border:1px solid var(--line);border-radius:18px;background:#201d29;padding:22px;min-width:0}.grid{display:grid;grid-template-columns:1.04fr 1fr;align-items:start;gap:18px}.section{margin:16px 0 10px;border-top:1px solid var(--line);padding-top:16px}h1,h2,h3,p{margin:0}h1{font-size:22px}h2{font-size:16px;font-weight:600}h3{font-size:14px}.sub,small,.label,footer{color:var(--muted);font-size:13px}.sub{margin-top:6px}.label{display:block;margin-bottom:5px}.top{margin-bottom:15px}.group{display:flex;gap:5px;border-radius:12px;background:#12111b;padding:4px}.group button,.group button:hover{border:none;color:#cfbfc8;background:none;padding:8px 17px}.group button.active{background:#583749;color:#ffe5cd}button,input,select{font:inherit;line-height:1.4;border:1px solid #514352;border-radius:9px;color:inherit;background:#302937;padding:8px 11px}button{cursor:pointer;transition:background .12s}button:hover{background:#48384a;border-color:#95687a}button:focus-visible,input:focus,select:focus{outline:2px solid var(--gold);outline-offset:2px}button:disabled{opacity:.45;cursor:auto}button.mini{font-size:13px;padding:5px 9px}input,select{width:100%;min-width:0;background:#181622;font-variant-numeric:tabular-nums}select{padding:8px 4px}input{text-align:center}.two,.three{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.meters{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:5px}label{min-width:0}.progress{height:5px;overflow:hidden;border-radius:4px;background:#433544;margin-top:9px}.progress div{height:100%;background:var(--mint);transition:width .2s}.progress .enemy{background:#ff9cac}.glass{text-align:center;background:#2b2533;border-radius:12px;padding:9px}.glass svg{width:44px;display:block;margin:3px auto 5px}.glass select{text-align:center;font-size:14px}.small-top{margin-top:10px}.glass b{color:var(--gold)}#hand{min-height:38px;display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:8px 0}.card{color:#ffe0b9;border:1px solid #9d6d65;background:#503440;font-size:13px;padding:6px 10px}.pills{gap:6px}.primary{border:none;width:100%;padding:12px;letter-spacing:2px;background:var(--gold);color:#2e1d29;font-weight:bold;margin-top:14px}.primary:hover{background:#ffdda9}.accent{color:var(--gold)}.mint{color:var(--mint)}.result{background:linear-gradient(155deg,#352634,#201d29 45%)}.result h1{font-size:clamp(21px,2.5vw,29px);margin-top:8px}#note{min-height:23px}.num{font:500 27px/1.5 'Consolas',monospace;letter-spacing:-1.5px}.bar{display:flex;border-radius:8px;height:8px;overflow:hidden;margin:12px 0;background:#473d4b}.bar i{display:block}.end{background:var(--mint)}.loss{background:#fb98a4}.draw{background:#e4bd8b}.kv{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.kv button{max-width:100%}#chain{display:grid;gap:7px;margin-top:12px}#chain button{text-align:left;color:var(--mint);font-size:14px}table{width:100%;border-collapse:collapse;table-layout:auto;margin-top:6px}td,th{text-align:right;border-bottom:1px solid var(--line);padding:9px 3px;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}th{font-weight:400;color:var(--muted)}td:first-child,th:first-child{text-align:left;white-space:normal}tbody tr:first-child td{color:var(--mint)}details{margin-top:14px;font-size:13px;color:var(--muted)}summary{cursor:pointer;color:#f6d8b5}details p{margin-top:8px}.hide,[hidden]{display:none!important}#alert{color:#ffabb4}footer{margin:16px 0 6px}.hint{background:#171520;border-radius:10px;padding:12px;font-size:13px;margin-top:15px;color:#d3c4c8}.flag{color:#ecafae}a{color:var(--mint)}.modeinfo{margin:3px 0 14px;font-size:13px;color:var(--muted)}.track{letter-spacing:2px;font-size:11px;text-transform:uppercase;color:var(--gold)}@media(max-width:860px){.grid{grid-template-columns:1fr}main{max-width:600px;padding:14px}.panel{padding:16px}.logo{font-size:16px}.three{gap:6px}.num{font-size:23px}header{padding-bottom:14px}.group button{padding:8px 13px}.glass{padding:7px 4px}.tag{font-size:11px}}
+</style></head>
+<body><main>
+<header><div class="brand"><svg width="34" height="39" viewBox="0 0 36 42" fill="none" stroke="#ffc880" stroke-width="1.8"><path d="M2 6H34L18 25ZM18 25V37M8 37H28M8 13H28"/><path d="M23 17L33 1"/><circle cx="22" cy="17" r="3" fill="#ff9cac"/></svg><span class="logo">DIONYSUS</span><span class="title">酒诡求解器</span></div><span class="tag">●　本地计算　/　仅用可见信息</span></header>
+<!--CHAPTER-->
+<div class="top"><div class="group"><button id="long" class="active">跨轮规划</button><button id="short">单轮选杯</button></div><div class="pills"><span class="sub">试一局</span><button class="mini" data-demo="0">该留查验吗</button><button class="mini" data-demo="1">最后三点</button><button class="mini" data-demo="2">祝福连招</button><button class="mini" data-demo="3">梵会躲查验</button></div></div>
+<div class="grid">
+<section class="panel" id="editor">
+<div class="two">
+<label><span class="label mint">你　当前 / 上限</span><div class="meters"><input id="me" type="number" min="0" value="5" aria-label="玩家醉酒度"> / <input type="number" id="cap" min="1" value="15" aria-label="玩家上限"></div><div class="progress"><div id="pbar"></div></div></label>
+<label><span class="label flag">梵　当前 / 上限</span><div class="meters"><input id="foe" type="number" min="0" value="9" aria-label="梵的醉酒度"> / <input type="number" id="limit" min="1" value="18" aria-label="梵的上限"></div><div class="progress"><div class="enemy" id="fbar"></div></div></label>
+</div>
+<div class="section"><div class="line"><h2>洗牌前的酒单</h2><small>基础度数，顺序不限</small></div>
+<div class="three small-top" id="pool"></div>
+<div class="line small-top"><h2>洗牌后的杯位</h2><button class="mini" id="clear">清除查验与加倍</button></div>
+<div id="cups" class="three small-top"></div>
+<p class="sub">上栏填已经查验的基础度数，下栏填单杯祝福总倍率。</p></div>
+<div class="section"><div class="line"><h2>当前手牌</h2><small>点击已选卡移除</small></div><div id="hand"></div><div id="add" class="pills"></div>
+<div class="two small-top" id="lvbox" hidden><label><span class="label">设置单卡解锁等级</span><select id="rankCard"></select></label><label><span class="label">最高等级</span><select id="rank"><option value="1">Lv.1</option><option value="2">Lv.2</option><option value="3">Lv.3</option><option value="4">Lv.MAX</option></select></label></div></div>
+<div class="section two"><label><span class="label">当前轮全局倍率</span><select id="multi"><option value="1">正常 ×1</option><option value="2">双倍 ×2</option><option value="3">三倍 ×3</option></select></label><label><span class="label">梵的选杯策略</span><select id="rival"><option value="uniform">均匀随机</option><option value="wary">回避查验与加倍</option><option value="center">偏爱中杯</option></select></label></div>
+<div class="two" id="more"><label><span class="label">手牌上限</span><select id="maxHand"><option>2</option><option>3</option></select></label><label><span class="label">规划目标</span><select id="tie"><option value="0.5">胜计 1，平计 0.5</option><option value="0">只最大化获胜概率</option><option value="2">同醉重开 · 较慢</option></select></label>
+<label style="grid-column:1/-1"><span class="label">抽牌权重</span><select id="decay"><option value="0">固定 70 / 20 / 10</option><option value="1">双杯与冷静每留一张，同类权重 ×0.7</option></select></label></div>
+<button id="solve" class="primary">计算推荐操作</button><p id="alert" role="alert"></p></section>
+<section class="panel result" id="output" aria-live="polite">
+<div class="line"><span class="track">Recommended play</span><span id="status" class="sub"></span></div>
+<h1 id="suggest">分析中…</h1><p id="note" class="sub"></p><div id="body">
+<div class="three small-top" id="stats"></div><div class="bar" id="bar"></div><p id="hint" class="sub"></p>
+<div id="chain"></div><div id="journey" class="small-top"></div>
+<div class="section"><div class="line"><h2>比较首步</h2><small id="scope"></small></div>
+<table><thead><tr><th>行动</th><th id="cw">胜</th><th id="ct">平</th><th id="cl">负</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="model" class="hint"></p>
+</div>
+<details open><summary>计算范围与限制</summary><p id="rules"></p>
+<p>默认梵在余杯中均匀选择。回避模型假设她知道查验过哪个位置，但看不到结果，查验标记使权重降为 ¼，倍率再除以该杯祝福倍数。偏爱中杯时，中杯权重是边杯的 4 倍。这两种是假想对手。</p>
+<p>只支持普通结算、双倍或三倍。到达上限算出局，双方同时出局记平，超醉为超过上限至少 10。未模拟额外梵诡、灵魂、被动、封印、税费、手牌重置或倒转选杯。若实际规则不同，请勿直接套用。</p></details>
+</section></div>
+<section class="panel" style="margin-top:18px" id="field">
+<div class="line"><h2>实机核验　<span class="tag">手动记录</span></h2><button class="mini" id="download" disabled>导出记录 JSON</button></div>
+<p class="sub">选杯前锁定实际要执行的动作，结算后核对。本页不读取游戏，关闭前请导出。演示局请保留「练习」。</p>
+<div class="grid section">
+<div><div class="line"><h3 class="accent">01　选杯之前</h3><span class="sub" id="ready"></span></div>
+<div class="two small-top">
+<label><span class="label">样本来源</span><select id="source"><option value="practice">练习</option><option value="stock">实机 · 原版</option><option value="custom">实机 · 群友 AI</option></select></label>
+<label><span class="label">游戏 / AI 版本</span><input id="opponent" maxlength="80" value="1.0.1.3088" placeholder="请填版本或权重编号"></label>
+<label><span class="label">对局编号</span><input id="match" maxlength="50" value="001"></label>
+<label><span class="label">轮次</span><input id="round" type="number" min="1" value="1"></label></div>
+<label><span class="label small-top">实际执行的最后一步</span><select id="chosen"></select></label>
+<p class="sub" id="prehelp"></p>
+<button id="freeze" class="primary">锁定本轮预测</button>
+</div>
+<div><div class="line"><h3 class="mint">02　结算之后</h3><button class="mini" id="cancel" disabled>取消本次锁定</button></div>
+<p id="snapshot" class="sub">请先在上方计算局面，再锁定操作。</p>
+<div class="two small-top">
+<label><span class="label">你的结算醉酒度</span><input id="endPlayer" type="number" min="0" placeholder="清零前"></label>
+<label><span class="label">梵的结算醉酒度</span><input id="endFemme" type="number" min="0" placeholder="清零前"></label>
+<label><span class="label">梵喝哪杯</span><select id="actualSlot"><option value="?">未看清</option><option value="0">左杯</option><option value="1">中杯</option><option value="2">右杯</option><option value="both">剩余两杯</option></select></label>
+<label><span class="label">实际结果</span><select id="actualResult"><option value="">请选择</option><option value="continue">继续</option><option value="win">我胜</option><option value="loss">我负</option><option value="tie">同醉</option></select></label></div>
+<button id="saveRound" class="primary" disabled>核验并记录</button>
+</div></div>
+<p class="hint" id="feedback" role="status">数值吻合只说明该结果可能出现。实际概率和整局胜率需要独立验证。</p>
+<details id="distribution"><summary>本轮可能的结算</summary><div id="possibilities" class="sub"></div></details>
+<div id="summary" class="sub"></div></section>
+<footer>《酒鬼女神的酒诡》非官方研究工具　·　整趟默认普通 v6 / E，或加浓 1.0.2 R4 / H3　·　离线模拟，不连接游戏</footer></main>
+<script id="core">/*OFFLINE_ENGINE*/</script><script>/*APP*/</script></body></html>

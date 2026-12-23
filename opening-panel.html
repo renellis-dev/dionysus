@@ -1,0 +1,58 @@
+<details class="panel" id="chapter" style="margin:0 0 18px;padding:16px 20px">
+<summary><b class="mint">0.3　第一章三连战</b>　换诡、连续换酒与保留上限　·　展开计算</summary>
+<div class="grid section">
+<div>
+<div class="line"><h2>当前局面</h2><div class="pills"><button id="opExample" class="mini">换诡案例</button><button id="opConflict" class="mini">水的规则反转</button></div></div>
+<p class="sub">独立输入，仅支持一级基础三卡。按未解锁特调、初始上限 15、每场重新空手计算。</p>
+<div class="three small-top">
+<label><span class="label">难度</span><select id="opHard"><option value="1">加浓</option><option value="0">普通</option></select></label>
+<label><span class="label">当前场次</span><select id="opStage"><option value="0">第一场</option><option value="1">第二场</option><option value="2" selected>第三场</option></select></label>
+<label><span class="label">剩余蜡烛</span><select id="opLives"><option value="0">0</option><option value="1">1 · 假设</option></select></label>
+<label><span class="label">你的醉酒度</span><input id="opMe" type="number" min="0" max="14" value="7"></label>
+<label><span class="label" id="opFoeLabel">梵 / 27</span><input id="opFoe" type="number" min="0" value="7"></label>
+<label><span class="label">当前上限</span><select id="opCap"><option>15</option><option>12</option><option>9</option><option>6</option><option>3</option></select></label>
+</div>
+<div class="two small-top">
+<label><span class="label">手牌</span><select id="opHand"></select></label>
+<label><span class="label">剩余预算 · 0 至 100 币</span><input type="number" min="0" max="100" step="10" value="100" id="opCoins"></label>
+<label><span class="label">本轮梵诡</span><select id="opRule"><option value="0">无</option><option value="1">1 号 · 双倍</option><option value="3">3 号 · 水</option><option value="4" selected>4 号 · 生命之水</option></select></label>
+<label><span class="label">决策时点</span><select id="opPhase"><option value="offer">接诡之前</option><option value="rack">决定是否换酒</option><option value="cup">锁定酒单后</option></select></label>
+<label id="opRackBox"><span class="label">当前酒单 · 倍率前</span><select id="opRack"></select></label>
+<label id="opUsedBox"><span class="label">本轮已换酒次数</span><input id="opUsed" type="number" min="0" max="5" value="0"></label>
+<label id="opKnownBox"><span class="label">已验出的度数</span><select id="opKnown"></select></label>
+</div>
+<details><summary>调整待验证的规则</summary>
+<div class="two small-top"><label><span class="label">3 号水的来源</span><select id="opWater"><option value="1">临时入池并转化</option><option value="0">只转化</option></select></label>
+<label><span class="label">1 号换酒成本</span><select id="opDouble"><option value="1">费用翻倍</option><option value="0">原价</option></select></label></div></details>
+<button id="opGo" class="primary">比较剩余场次全胜率</button>
+</div>
+<div aria-live="polite"><span class="track">Chapter I</span><h1 id="opTitle" class="accent">要花 100 币换掉 4 号吗？</h1>
+<p id="opDesc" class="sub">载入的局面来自一对结果相反的模拟。点左侧按钮，比较接诡和换诡。</p>
+<table><thead><tr><th>行动</th><th>估计全胜率</th></tr></thead><tbody id="opRows"></tbody></table>
+<p class="sub" id="opSensitivity"></p>
+<p class="hint">只展开当前梵诡，后续用无梵诡的跨场估值。换诡一次，允许抽回原诡。每轮首次换酒免费，之后费用按 10、20、30… 递增。预算全程共享，无收入、升级、灵魂或特调。双方同醉时保留手牌重开，单独出局耗烛重试。梵在余杯中均匀选杯。</p>
+<p class="sub">数据来自本机版本 1.0.1.3088。第一章换酒基价、同醉、蜡烛、规则顺序与刷新行为仍含假设。结果仅适用于这个模型，不能外推整趟通关。</p>
+</div></div></details>
+<details class="panel" style="margin:0 0 18px;padding:16px 20px" id="probes">
+<summary><b class="accent">实机判别</b>　3 号水、17 号梵的祝福与 120 号酒</summary>
+<div class="section"><h2>3 号 · 首次酒单</h2>
+<p class="sub">只统计初始基础酒池、仅有 3 号、没有其他加成的局面。每次换酒前只记下首次酒单，含水与无水都要记。按整盘填写次数，关闭页面后不保留。</p>
+<div class="two small-top">
+<div class="two"><label>无水<input id="water0" type="number" min="0" value="0"></label><label>1 杯水<input id="water1" type="number" min="0" value="0"></label></div>
+<div class="two"><label>2 杯水<input id="water2" type="number" min="0" value="0"></label><label>3 杯水<input id="water3" type="number" min="0" value="0"></label></div>
+</div><p id="waterReport" class="hint"></p></div>
+<div class="grid section"><div>
+<div class="pills"><button class="mini" id="prA">双杯对照</button><button class="mini" id="prB">梵先出局</button><button class="mini" id="prC">动态酒</button></div>
+<div class="two small-top">
+<label><span class="label">核对对象</span><select id="prKind"><option value="D">17 号 · 双杯</option><option value="P">17 号 · 普饮</option><option value="wine">120 号 · 酒单</option></select></label>
+<label><span class="label">梵当前醉酒度</span><input type="number" id="prFoe" min="0" value="0"></label>
+</div>
+<div class="three small-top" id="prMore">
+<label><span class="label">你的醉酒度</span><input type="number" id="prMe" min="0" value="2"></label>
+<label><span class="label">你的上限</span><input type="number" id="prCap" min="1" value="15"></label>
+<label><span class="label">梵的上限</span><input type="number" id="prLimit" value="18"></label>
+<label><span class="label">你喝的第一杯</span><input type="number" id="prFirst" min="1" max="99" value="1"></label>
+<label><span class="label">你喝的第二杯</span><input type="number" id="prSecond" min="1" max="99" value="5"></label>
+<label><span class="label">梵喝的杯</span><input type="number" id="prOther" min="1" max="99" value="5"></label></div>
+</div><div><h2 id="prTitle">对照预测</h2><p class="sub" id="prLeft"></p><p class="sub" id="prRight"></p>
+<p class="hint" id="prHint"></p><p class="sub">只比较无其他修正的正度数。请用清零前的数值，避开减半、被动与额外倍率。两种解释若预测相同，这局不能区分它们。这里的演示不计入实机记录。</p></div></div></details>

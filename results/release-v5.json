@@ -1,0 +1,301 @@
+{
+  "candidate": {
+    "plan": true,
+    "build": true,
+    "split": true,
+    "finish": true
+  },
+  "summary": [
+    {
+      "config": {
+        "rng": 2,
+        "delay": 3,
+        "hard": true,
+        "tip": false,
+        "peak": false,
+        "half": false,
+        "water": true,
+        "tieXP": true,
+        "trip": 0.5,
+        "coin": 0.5,
+        "ending": 10,
+        "condition": "standard",
+        "freeIce": false
+      },
+      "start": 191480001,
+      "n": 6000,
+      "before": {
+        "reach": [
+          6000,
+          3213,
+          373,
+          25
+        ],
+        "dead": [
+          2787,
+          2840,
+          345,
+          24
+        ],
+        "clear": 1,
+        "loss": 5982,
+        "collapse": 0,
+        "trip": 14,
+        "limit": 3,
+        "tip": 69,
+        "fragment": 25,
+        "choices": 982532,
+        "swaps": 14825,
+        "rerolls": 195941,
+        "shortest": {
+          "seed": 191482676,
+          "choices": 2610,
+          "clears": 23
+        }
+      },
+      "after": {
+        "reach": [
+          6000,
+          3915,
+          669,
+          39
+        ],
+        "dead": [
+          2085,
+          3246,
+          628,
+          30
+        ],
+        "clear": 7,
+        "loss": 5981,
+        "collapse": 0,
+        "trip": 8,
+        "limit": 4,
+        "tip": 90,
+        "fragment": 39,
+        "choices": 1315433,
+        "swaps": 22284,
+        "rerolls": 272826,
+        "shortest": {
+          "seed": 191480094,
+          "choices": 2123,
+          "clears": 13
+        }
+      },
+      "both": [
+        5992,
+        7,
+        1,
+        0
+      ],
+      "examples": {
+        "gain": 191480094,
+        "regression": 191482676
+      },
+      "stages": [
+        {
+          "up": 0,
+          "down": 0,
+          "delta": 0,
+          "approx95": [
+            0,
+            0
+          ],
+          "pExact": 1
+        },
+        {
+          "up": 1540,
+          "down": 838,
+          "delta": 0.117,
+          "approx95": [
+            0.101346398145132,
+            0.13265360185486802
+          ],
+          "pExact": 1.5717727990936802e-47
+        },
+        {
+          "up": 596,
+          "down": 300,
+          "delta": 0.04933333333333333,
+          "approx95": [
+            0.039634335075872065,
+            0.0590323315907946
+          ],
+          "pExact": 2.5988453495973328e-23
+        },
+        {
+          "up": 39,
+          "down": 25,
+          "delta": 0.0023333333333333335,
+          "approx95": [
+            -0.0002795507198399736,
+            0.00494621738650664
+          ],
+          "pExact": 0.10342187831608149
+        }
+      ],
+      "complete": {
+        "up": 7,
+        "down": 1,
+        "delta": 0.001,
+        "approx95": [
+          0.00007631670974714625,
+          0.0019236832902528537
+        ],
+        "pExact": 0.0703125
+      }
+    },
+    {
+      "config": {
+        "rng": 2,
+        "delay": 3,
+        "hard": false,
+        "tip": false,
+        "peak": false,
+        "half": false,
+        "water": true,
+        "tieXP": true,
+        "trip": 0.5,
+        "coin": 0.5,
+        "ending": 10,
+        "condition": "standard",
+        "freeIce": false
+      },
+      "start": 181310001,
+      "n": 2200,
+      "before": {
+        "reach": [
+          2200,
+          1744,
+          835,
+          327
+        ],
+        "dead": [
+          456,
+          909,
+          498,
+          92
+        ],
+        "clear": 232,
+        "loss": 1936,
+        "collapse": 0,
+        "trip": 19,
+        "limit": 13,
+        "tip": 419,
+        "fragment": 328,
+        "choices": 1184302,
+        "swaps": 19516,
+        "rerolls": 246050,
+        "shortest": {
+          "seed": 181311663,
+          "choices": 1075,
+          "clears": 14
+        }
+      },
+      "after": {
+        "reach": [
+          2200,
+          1883,
+          1011,
+          365
+        ],
+        "dead": [
+          317,
+          872,
+          636,
+          89
+        ],
+        "clear": 274,
+        "loss": 1878,
+        "collapse": 0,
+        "trip": 36,
+        "limit": 12,
+        "tip": 470,
+        "fragment": 366,
+        "choices": 1310741,
+        "swaps": 23262,
+        "rerolls": 276819,
+        "shortest": {
+          "seed": 181312000,
+          "choices": 1111,
+          "clears": 15
+        }
+      },
+      "both": [
+        1743,
+        225,
+        183,
+        49
+      ],
+      "examples": {
+        "gain": 181310004,
+        "regression": 181310010
+      },
+      "stages": [
+        {
+          "up": 0,
+          "down": 0,
+          "delta": 0,
+          "approx95": [
+            0,
+            0
+          ],
+          "pExact": 1
+        },
+        {
+          "up": 322,
+          "down": 183,
+          "delta": 0.06318181818181819,
+          "approx95": [
+            0.04333146428328945,
+            0.08303217208034692
+          ],
+          "pExact": 6.444240315995426e-10
+        },
+        {
+          "up": 521,
+          "down": 345,
+          "delta": 0.08,
+          "approx95": [
+            0.05399052876057709,
+            0.10600947123942292
+          ],
+          "pExact": 2.4209634957248594e-9
+        },
+        {
+          "up": 279,
+          "down": 241,
+          "delta": 0.017272727272727273,
+          "approx95": [
+            -0.0030349158873483814,
+            0.03758037043280293
+          ],
+          "pExact": 0.10459323179555055
+        }
+      ],
+      "complete": {
+        "up": 225,
+        "down": 183,
+        "delta": 0.019090909090909092,
+        "approx95": [
+          0.001109031731632168,
+          0.03707278645018602
+        ],
+        "pExact": 0.04224487437962336
+      }
+    }
+  ],
+  "late": {
+    "states": 40,
+    "repeats": 8,
+    "oldClear": 48,
+    "newClear": 66,
+    "rescued": 51,
+    "regressed": 33,
+    "delta": 0.05625,
+    "byState95": [
+      -0.0005678460363038387,
+      0.11306784603630385
+    ]
+  }
+}

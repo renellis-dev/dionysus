@@ -1,0 +1,181 @@
+/* Palette from persona/character-sheet.md: bone white, ink, one violet
+   accent; champagne only as the sober (Apollo) light. Shapes borrow the
+   game's own language: a ragged sash (obi) across the frame and a slanted
+   brush swipe behind the focused choice. */
+@font-face {
+  font-family: "Dio Serif";
+  src: url(fonts/serif-bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #e8ca8a }
+:root {
+  transition: --accent .6s ease;
+  --ink: #16141c;
+  --bone: #eee9e4;
+  --char: #211e27;
+  --edge: #8e8893;
+  --faint: #aaa4b0;
+  --gold: #e8ca8a;
+  --violet: #b45cff;
+  --plum: #5b2a6e;
+  --wine: #e0526b;
+  --accent: var(--gold);
+  --serif: "Dio Serif", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+  --sans: "Microsoft YaHei UI", "DengXian", "Noto Sans CJK SC", sans-serif;
+  font: 13px/1.5 var(--sans);
+  color: var(--bone);
+  color-scheme: dark;
+  user-select: none;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { width: 400px; height: 100%; margin: 0; overflow: hidden; background: transparent }
+body { position: relative }
+button, select { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0 }
+button:focus-visible, select:focus-visible { outline: 2px solid var(--violet); outline-offset: 1px }
+svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round }
+
+/* The torn outline every panel shares. */
+.torn { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; overflow: visible }
+.torn path { fill: var(--panel, var(--ink)); stroke: var(--edge); stroke-width: 1.4 }
+
+/* Portrait */
+#stage { position: absolute; top: 84px; left: 0; width: 400px; height: 400px; cursor: grab }
+#stage:active { cursor: grabbing }
+#portrait { position: absolute; inset: 0 }
+canvas { width: 100%; height: 100%; display: block }
+#cutin { position: absolute; inset: 0; clip-path: inset(0 round 18px 26px 18px 22px) }
+/* The rig writes cross-fade opacity inline. This guard masks the entire
+   portrait for every painted cut-in, including the first/last fade frame. */
+#stage:has(#cutin:not([hidden])) #portrait { visibility: hidden; opacity: 0 !important }
+#cutTitle { position: absolute; font: 700 15px var(--serif); color: var(--bone); letter-spacing: .08em;
+  -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill }
+#modelFault { position: absolute; top: 300px; left: 0; right: 0; margin: 0; text-align: center; color: var(--faint) }
+
+/* Speech balloon: a manga balloon in her own line weight. Never takes
+   the pointer, so the game behind it stays clickable. */
+#bubble {
+  position: absolute; left: 18px; width: min(364px, 100vw - 36px); bottom: calc(100% - 100px);
+  display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; pointer-events: none;
+}
+#speech, #echo {
+  grid-area: 1 / 1; margin: 0; max-width: 100%; padding: 6px 12px; overflow-wrap: anywhere;
+  font: 700 15px/1.35 var(--serif); color: var(--ink); background: var(--bone);
+  border: 2.5px solid var(--ink); border-radius: 20px 24px 18px 22px / 18px 20px 22px 18px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+/* Three rows of ordinary dialogue still fit above the portrait at y=84. */
+#bubble.long #speech, #bubble.long #echo { font-size: 14px }
+#speech::after { content: attr(data-rest); visibility: hidden }
+#announcement { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+#speech:empty, #echo:empty { visibility: hidden }
+#echo { opacity: 0; transition: opacity .26s ease-out }
+#echo.fading { opacity: 1; transition: none }
+.tail { grid-area: 2 / 1; width: 28px; height: 22px; margin: -3px 0 0 70px; overflow: visible }
+.tail path { fill: var(--bone); stroke: var(--ink); stroke-width: 2.5 }
+#bubble:has(#speech:empty):not(:has(#echo.fading)) .tail { visibility: hidden }
+#bubble.enter #speech { animation: pop .14s ease-out }
+@keyframes pop { from { transform: translateY(4px) scale(.97); opacity: 0 } }
+
+/* Sash (obi) at her feet: the next move, readable from the corner of an eye. */
+/* Anchored to the window's bottom edge so she can sit on the taskbar;
+   the drawer grows upward over her chest. */
+#card { position: absolute; bottom: 6px; left: 8px; right: 8px }
+body:has(#devbar:not([hidden])) #card { bottom: 44px }
+#obi {
+  position: relative; isolation: isolate; display: flex; align-items: center; gap: 10px;
+  min-height: 58px; padding: 6px 14px 6px 12px; cursor: grab;
+  transform: rotate(-1.2deg); transition: min-height .16s ease-out;
+}
+#obi:active { cursor: grabbing }
+/* No width animation: the swipe must cover every glyph from the first frame. */
+#swipe { position: absolute; left: 6px; top: 7px; bottom: 7px; width: var(--swipe, 60%); z-index: -1 }
+#swipe svg { width: 100%; height: 100%; display: block }
+#swipe path { fill: var(--accent); stroke: none }
+#card[data-alert=high] #swipe path { fill: var(--wine) }
+#recommend {
+  flex: 1; min-width: 0; padding-left: 6px;
+  font: 700 22px/1.25 var(--serif); color: var(--ink); letter-spacing: .02em; overflow-wrap: anywhere;
+}
+#recommend.long { font-size: 18px }
+#recommend.xlong { font-size: 15px }
+#odds { flex: none; align-self: stretch; display: grid; justify-items: end; align-content: space-between; margin: -20px -4px 0 0 }
+#scope { font-size: 10.5px; color: var(--faint); white-space: nowrap; margin-right: 4px }
+#survival {
+  font: 700 30px/1 var(--serif); letter-spacing: -.02em; font-variant-numeric: tabular-nums;
+  color: var(--bone); -webkit-text-stroke: 5px var(--ink); paint-order: stroke fill;
+}
+/* A certain hand is a footnote, not a headline; risk earns the big stamp. */
+#card[data-tier=sure] #survival { font-size: 20px; -webkit-text-stroke-width: 4px }
+#card[data-tier=gamble] #survival { color: var(--gold) }
+#card[data-tier=dire] #survival { color: var(--wine) }
+#where { display: none; flex: none; font-size: 11.5px; color: var(--faint) }
+
+/* Idle: a thin quiet strip. Nothing moves until it is her turn again. */
+#card[data-state=idle] #obi { min-height: 28px; padding-block: 3px }
+#card[data-state=idle] #swipe { width: 0 }
+#card[data-state=idle] #recommend { font: 13px/1.4 var(--sans); color: var(--faint); padding-left: 2px }
+#card[data-state=idle] #odds { display: none }
+#card[data-state=idle] #where { display: block }
+#card[data-state=result] #obi { min-height: 36px }
+#card[data-state=result] #swipe { width: 0 }
+#card[data-state=result] #recommend { color: var(--bone); font-size: 17px }
+#card[data-state=result] #odds { display: none }
+
+#note { margin: 0 4px 6px; font-size: 12px; color: var(--gold) }
+
+/* Drawer: everything the sash leaves out. */
+#drawer { position: relative; isolation: isolate; --panel: var(--char); margin: 0 2px 5px; padding: 7px 13px 8px }
+#drawer header { display: flex; gap: 8px; align-items: baseline; font-size: 11.5px; color: var(--faint); margin-bottom: 3px }
+#round { color: var(--bone); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+#mood { margin-left: auto; color: var(--accent); white-space: nowrap }
+#react { color: var(--wine); white-space: nowrap }
+#react:empty { display: none }
+dl { display: grid; grid-template-columns: 30px 1fr; gap: 1px 10px; margin: 0 }
+dt { font-size: 11.5px; color: var(--faint); line-height: 1.65 }
+dd { margin: 0; font-size: 12px; line-height: 1.55 }
+#quoteNote { margin: 4px 0 0 40px; padding-left: 8px; border-left: 2px solid var(--accent); color: var(--gold); font-size: 12px }
+#unverified { margin: 5px 0 0; font-size: 11px; color: var(--gold) }
+body.quiet #bubble { display: none }
+#cause, #live { margin: 6px 0 0; font-size: 11px; color: var(--faint); overflow-wrap: anywhere }
+#card:not([data-state=decide]) .d { display: none }
+#card:not([data-state=decide]) dl { grid-template-columns: 1fr }
+
+/* Replay controls: developer only. */
+#devbar { position: absolute; left: 8px; right: 8px; bottom: 4px; height: 32px; isolation: isolate; --panel: var(--char);
+  display: flex; align-items: center; gap: 4px; padding: 0 8px; font-size: 12px; color: var(--faint) }
+#devbar > button { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 4px }
+#devbar > button:hover { color: var(--bone); background: #ffffff14 }
+#devbar button svg { width: 15px; height: 15px }
+#play svg, #next svg { fill: currentColor }
+#seek { flex: 1; min-width: 0; height: 4px; accent-color: var(--violet); cursor: pointer }
+#time { font-variant-numeric: tabular-nums }
+#speed { width: 34px !important; color: var(--violet); font-weight: 700 }
+#devpanel { position: absolute; right: 0; bottom: 36px; width: 300px; padding: 8px 12px; background: var(--char);
+  border: 1.4px solid var(--edge); display: grid; gap: 6px }
+#devpanel label { display: flex; gap: 10px; align-items: center }
+#devpanel select { flex: 1; min-width: 0; background: var(--ink); padding: 3px 6px; border: 1px solid #ffffff22 }
+
+/* Context menu, drawn in the same torn frame instead of a native one. */
+#menu { position: absolute; z-index: 10; width: 208px; padding: 7px 6px; isolation: isolate; font-size: 13px }
+#menu button[data-cmd], #menu .row { position: relative; display: flex; align-items: center; width: 100%; height: 30px; padding: 0 10px; gap: 8px }
+#menu button[data-cmd]::before { content: ""; position: absolute; inset: 3px 2px; z-index: -1; background: var(--plum);
+  transform: skewX(-12deg); opacity: 0 }
+#menu button[data-cmd]:hover::before, #menu button[data-cmd]:focus-visible::before { opacity: 1 }
+#menu kbd { margin-left: auto; font: 11px var(--sans); color: var(--faint) }
+#menu .check { margin-left: auto; width: 15px; height: 15px; stroke-width: 2.4; color: var(--violet); visibility: hidden }
+#menu [aria-checked=true] .check { visibility: visible }
+#extra:not(:has(> :not([hidden], hr))) { display: none }
+#menu hr { border: 0; border-top: 1px solid #ffffff1f; margin: 4px 8px }
+#menu .row > span:first-child { color: var(--faint); font-size: 12px; flex: none }
+.seg { margin-left: auto; display: flex; gap: 2px }
+.seg button { height: 22px; min-width: 30px; padding: 0 5px; font-size: 12px; color: var(--faint); border-radius: 3px }
+.seg button:hover { color: var(--bone); background: #ffffff14 }
+.seg button[aria-checked=true] { color: var(--ink); background: var(--violet); font-weight: 700 }
+
+/* Captures must be deterministic. */
+.capture, .capture * { transition: none !important; animation: none !important }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { transition: none !important; animation: none !important }
+}

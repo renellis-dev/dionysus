@@ -1,0 +1,2927 @@
+{
+  "index": "00c693216ea657fa7c85bc3e63359ff469732ec37c39747533037f641e71d212",
+  "global": "40c9c3bb050cf4eaf2c863e80603dae1b67347465b276fccf5de6bcacef17412",
+  "hardMultiplier": 1.5,
+  "deck": [
+    5,
+    45,
+    45,
+    5
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "rounds": [
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 6,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 12,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 18,
+          "reroll": 0
+        }
+      ],
+      "reroll": null,
+      "singles": [
+        {
+          "id": 1,
+          "weight": 2,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 3,
+          "weight": 0.5,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 4,
+          "weight": 2,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 5,
+          "weight": 1,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 7,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        }
+      ],
+      "pairRate": 0,
+      "pairs": []
+    },
+    {
+      "id": 2,
+      "rounds": [
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 36,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 42,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 48,
+          "reroll": 0
+        }
+      ],
+      "reroll": 20,
+      "singles": [
+        {
+          "id": 1,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 3,
+          "weight": 0.5,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 8,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 19,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 9,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 5,
+          "weight": 1,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 7,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        }
+      ],
+      "pairRate": 0.4,
+      "pairs": [
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            1,
+            19
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            8,
+            7
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            8,
+            1
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 140
+        },
+        {
+          "ids": [
+            3,
+            19
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 175
+        },
+        {
+          "ids": [],
+          "weight": 1,
+          "scale": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "rounds": [
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 66,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 72,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 78,
+          "reroll": 0
+        }
+      ],
+      "reroll": 30,
+      "singles": [
+        {
+          "id": 2,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 8,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 9,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 11,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 12,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 19,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 13,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 6,
+          "weight": 2,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 14,
+          "weight": 1,
+          "scale": 2,
+          "price": 300
+        },
+        {
+          "id": 5,
+          "weight": 1,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 7,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        }
+      ],
+      "pairRate": 0.7,
+      "pairs": [
+        {
+          "ids": [
+            2,
+            12
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            19,
+            11
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            14,
+            19
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            14,
+            12
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            14,
+            9
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            13,
+            11
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            13,
+            6
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            13,
+            2
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [],
+          "weight": 1,
+          "scale": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "rounds": [
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 108,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 138,
+          "reroll": 0
+        },
+        {
+          "internal": 0,
+          "table": 0,
+          "limit": 168,
+          "reroll": 0
+        }
+      ],
+      "reroll": 40,
+      "singles": [
+        {
+          "id": 2,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 8,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 9,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 11,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 12,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 19,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 13,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 14,
+          "weight": 1,
+          "scale": 2,
+          "price": 300
+        },
+        {
+          "id": 15,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 16,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 6,
+          "weight": 2,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 17,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 300
+        },
+        {
+          "id": 5,
+          "weight": 1,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 7,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        }
+      ],
+      "pairRate": 1,
+      "pairs": [
+        {
+          "ids": [
+            17,
+            11
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 350
+        },
+        {
+          "ids": [
+            17,
+            6
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 350
+        },
+        {
+          "ids": [
+            17,
+            2
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            15,
+            19
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            15,
+            9
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            15,
+            2
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            2,
+            12
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [
+            19,
+            11
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            14,
+            19
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            14,
+            12
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            14,
+            9
+          ],
+          "weight": 1,
+          "scale": 2,
+          "price": 350
+        },
+        {
+          "ids": [
+            13,
+            11
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            13,
+            6
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 280
+        },
+        {
+          "ids": [
+            13,
+            2
+          ],
+          "weight": 1,
+          "scale": 0,
+          "price": 210
+        },
+        {
+          "ids": [],
+          "weight": 1,
+          "scale": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "rounds": [
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 6,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 7,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 8,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 9,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 10,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 11,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 12,
+          "reroll": 0
+        },
+        {
+          "internal": 1,
+          "table": 1,
+          "limit": 13,
+          "reroll": 0
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 23,
+          "reroll": 0
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 24,
+          "reroll": 0
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 25,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 26,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 27,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 28,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 29,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 30,
+          "reroll": 60
+        },
+        {
+          "internal": 2,
+          "table": 1,
+          "limit": 31,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 42,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 43,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 44,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 45,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 46,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 47,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 48,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 49,
+          "reroll": 60
+        },
+        {
+          "internal": 3,
+          "table": 1,
+          "limit": 50,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 62,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 63,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 64,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 65,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 66,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 67,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 68,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 69,
+          "reroll": 60
+        },
+        {
+          "internal": 4,
+          "table": 2,
+          "limit": 70,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 83,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 84,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 85,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 86,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 87,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 88,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 89,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 90,
+          "reroll": 60
+        },
+        {
+          "internal": 5,
+          "table": 2,
+          "limit": 91,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 105,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 106,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 107,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 108,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 109,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 110,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 111,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 112,
+          "reroll": 60
+        },
+        {
+          "internal": 6,
+          "table": 2,
+          "limit": 113,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 128,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 129,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 130,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 131,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 132,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 133,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 134,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 135,
+          "reroll": 60
+        },
+        {
+          "internal": 7,
+          "table": 3,
+          "limit": 136,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 152,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 153,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 154,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 155,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 156,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 157,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 158,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 159,
+          "reroll": 60
+        },
+        {
+          "internal": 8,
+          "table": 3,
+          "limit": 160,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 177,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 178,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 179,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 180,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 181,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 182,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 183,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 184,
+          "reroll": 60
+        },
+        {
+          "internal": 9,
+          "table": 3,
+          "limit": 185,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 203,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 204,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 205,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 206,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 207,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 208,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 209,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 210,
+          "reroll": 60
+        },
+        {
+          "internal": 10,
+          "table": 3,
+          "limit": 211,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 230,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 231,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 232,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 233,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 234,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 235,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 236,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 237,
+          "reroll": 60
+        },
+        {
+          "internal": 11,
+          "table": 3,
+          "limit": 238,
+          "reroll": 60
+        },
+        {
+          "internal": 12,
+          "table": 3,
+          "limit": 258,
+          "reroll": 60
+        }
+      ],
+      "reroll": 50,
+      "singles": [
+        {
+          "id": 2,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 8,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        },
+        {
+          "id": 9,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 11,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 12,
+          "weight": 1,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 19,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 13,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 14,
+          "weight": 1,
+          "scale": 2,
+          "price": 300
+        },
+        {
+          "id": 15,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 16,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 6,
+          "weight": 2,
+          "scale": 0,
+          "price": 200
+        },
+        {
+          "id": 17,
+          "weight": 1.5,
+          "scale": 0,
+          "price": 300
+        },
+        {
+          "id": 5,
+          "weight": 1,
+          "scale": 0,
+          "price": 50
+        },
+        {
+          "id": 7,
+          "weight": 1,
+          "scale": 0,
+          "price": 100
+        }
+      ],
+      "pairRate": 0,
+      "pairs": []
+    }
+  ],
+  "players": [
+    {
+      "key": "1",
+      "xp": 0,
+      "xpHard": 0,
+      "cap": 15,
+      "initial": 0,
+      "hand": 2,
+      "lp": 0,
+      "extra": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "2",
+      "xp": 30,
+      "xpHard": 33,
+      "cap": 16,
+      "initial": 0,
+      "hand": 3,
+      "lp": 0,
+      "extra": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "3",
+      "xp": 33,
+      "xpHard": 38,
+      "cap": 17,
+      "initial": 0,
+      "hand": 3,
+      "lp": 1,
+      "extra": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "4",
+      "xp": 37,
+      "xpHard": 44,
+      "cap": 18,
+      "initial": 0,
+      "hand": 3,
+      "lp": 1,
+      "extra": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "5",
+      "xp": 41,
+      "xpHard": 50,
+      "cap": 19,
+      "initial": 0,
+      "hand": 3,
+      "lp": 1,
+      "extra": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "6",
+      "xp": 45,
+      "xpHard": 57,
+      "cap": 20,
+      "initial": 1,
+      "hand": 4,
+      "lp": 2,
+      "extra": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "7",
+      "xp": 50,
+      "xpHard": 64,
+      "cap": 21,
+      "initial": 1,
+      "hand": 4,
+      "lp": 2,
+      "extra": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "8",
+      "xp": 54,
+      "xpHard": 71,
+      "cap": 22,
+      "initial": 1,
+      "hand": 4,
+      "lp": 2,
+      "extra": [
+        4,
+        10
+      ]
+    },
+    {
+      "key": "9",
+      "xp": 59,
+      "xpHard": 79,
+      "cap": 23,
+      "initial": 1,
+      "hand": 4,
+      "lp": 2,
+      "extra": [
+        4,
+        10
+      ]
+    },
+    {
+      "key": "10",
+      "xp": 64,
+      "xpHard": 87,
+      "cap": 24,
+      "initial": 1,
+      "hand": 4,
+      "lp": 3,
+      "extra": [
+        5,
+        10
+      ]
+    },
+    {
+      "key": "11",
+      "xp": 69,
+      "xpHard": 96,
+      "cap": 25,
+      "initial": 1,
+      "hand": 5,
+      "lp": 3,
+      "extra": [
+        5,
+        10
+      ]
+    },
+    {
+      "key": "12",
+      "xp": 75,
+      "xpHard": 105,
+      "cap": 26,
+      "initial": 1,
+      "hand": 5,
+      "lp": 3,
+      "extra": [
+        5,
+        10
+      ]
+    },
+    {
+      "key": "13",
+      "xp": 80,
+      "xpHard": 114,
+      "cap": 27,
+      "initial": 1,
+      "hand": 5,
+      "lp": 3,
+      "extra": [
+        5,
+        10
+      ]
+    },
+    {
+      "key": "14",
+      "xp": 86,
+      "xpHard": 124,
+      "cap": 28,
+      "initial": 1,
+      "hand": 5,
+      "lp": 3,
+      "extra": [
+        5,
+        10
+      ]
+    },
+    {
+      "key": "15",
+      "xp": 92,
+      "xpHard": 134,
+      "cap": 29,
+      "initial": 2,
+      "hand": 5,
+      "lp": 3,
+      "extra": [
+        6,
+        13
+      ]
+    },
+    {
+      "key": "16",
+      "xp": 98,
+      "xpHard": 145,
+      "cap": 30,
+      "initial": 2,
+      "hand": 6,
+      "lp": 3,
+      "extra": [
+        6,
+        13
+      ]
+    },
+    {
+      "key": "17",
+      "xp": 105,
+      "xpHard": 156,
+      "cap": 31,
+      "initial": 2,
+      "hand": 6,
+      "lp": 3,
+      "extra": [
+        6,
+        13
+      ]
+    },
+    {
+      "key": "18",
+      "xp": 111,
+      "xpHard": 167,
+      "cap": 32,
+      "initial": 2,
+      "hand": 6,
+      "lp": 3,
+      "extra": [
+        6,
+        13
+      ]
+    },
+    {
+      "key": "19",
+      "xp": 118,
+      "xpHard": 179,
+      "cap": 33,
+      "initial": 2,
+      "hand": 6,
+      "lp": 3,
+      "extra": [
+        6,
+        13
+      ]
+    },
+    {
+      "key": "20",
+      "xp": 125,
+      "xpHard": 191,
+      "cap": 34,
+      "initial": 2,
+      "hand": 7,
+      "lp": 3,
+      "extra": [
+        7,
+        13
+      ]
+    }
+  ],
+  "drinks": [
+    {
+      "id": 10,
+      "proof": 1,
+      "special": false,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": null
+    },
+    {
+      "id": 20,
+      "proof": 5,
+      "special": false,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": null
+    },
+    {
+      "id": 30,
+      "proof": -3,
+      "special": false,
+      "transform": true,
+      "skip": true,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": null
+    },
+    {
+      "id": 40,
+      "proof": 9,
+      "special": false,
+      "transform": true,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": null
+    },
+    {
+      "id": 50,
+      "proof": 1,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 8
+    },
+    {
+      "id": 60,
+      "proof": 1,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 5
+    },
+    {
+      "id": 70,
+      "proof": 1,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 9
+    },
+    {
+      "id": 80,
+      "proof": 5,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 6
+    },
+    {
+      "id": 90,
+      "proof": 5,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 4
+    },
+    {
+      "id": 100,
+      "proof": 5,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 10
+    },
+    {
+      "id": 110,
+      "proof": 5,
+      "special": true,
+      "transform": false,
+      "skip": false,
+      "dynamic": false,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": 7
+    },
+    {
+      "id": 120,
+      "proof": 1,
+      "special": true,
+      "transform": true,
+      "skip": false,
+      "dynamic": true,
+      "cards": [
+        [
+          1,
+          70
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "bonus": null
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "gates": [
+        1,
+        13,
+        25,
+        37
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "SelectGlass_CheckGlassAlcohol",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_CheckGlassAlcohol",
+            "value": 30
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_CheckGlassAlcohol",
+            "value": 60
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_CheckGlassAlcohol",
+            "value": 90
+          }
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "gates": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "decay": 0.7,
+      "effects": [
+        [
+          {
+            "kind": "SelectGlassTwice",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice",
+            "value": null
+          },
+          {
+            "kind": "ReduceAlcoholResult",
+            "value": 10
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice",
+            "value": null
+          },
+          {
+            "kind": "ReduceAlcoholResult",
+            "value": 25
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice",
+            "value": null
+          },
+          {
+            "kind": "ReduceAlcoholResult",
+            "value": 50
+          }
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "gates": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "decay": 0.7,
+      "effects": [
+        [
+          {
+            "kind": "AddAlcoholToPlayer",
+            "value": -8
+          },
+          {
+            "kind": "AddAlcoholMax",
+            "value": -3
+          }
+        ],
+        [
+          {
+            "kind": "AddAlcoholToPlayer",
+            "value": -8
+          },
+          {
+            "kind": "AddAlcoholMax",
+            "value": -2
+          }
+        ],
+        [
+          {
+            "kind": "AddAlcoholToPlayer",
+            "value": -8
+          },
+          {
+            "kind": "AddAlcoholMax",
+            "value": -1
+          }
+        ],
+        [
+          {
+            "kind": "AddAlcoholToPlayer",
+            "value": -10
+          },
+          {
+            "kind": "AddAlcoholMax",
+            "value": -1
+          }
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "gates": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "SelectGlass_MultiplyAlcohol",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_MultiplyAlcohol",
+            "value": 3
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_MultiplyAlcohol",
+            "value": 4
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_MultiplyAlcohol",
+            "value": 5
+          }
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "gates": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "SelectGlassTwice_Fam",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice_Fam",
+            "value": 70
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice_Fam",
+            "value": 90
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlassTwice_Fam",
+            "value": 100
+          }
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "gates": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "RemoveGlass",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "RemoveGlass",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "kind": "RemoveGlass",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 100
+          }
+        ],
+        [
+          {
+            "kind": "RemoveGlass",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 100
+          }
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "gates": [
+        1,
+        13,
+        25,
+        37
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "AddDrawCardByAlcoh",
+            "value": -1
+          }
+        ],
+        [
+          {
+            "kind": "AddDrawCardByAlcoh",
+            "value": -2
+          }
+        ],
+        [
+          {
+            "kind": "AddDrawCardByAlcoh",
+            "value": -3
+          }
+        ],
+        [
+          {
+            "kind": "AddDrawCardByAlcoh",
+            "value": -4
+          }
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "gates": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "SelectGlass_ChangeDrink_CoinFlip",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_ChangeDrink_CoinFlip",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_ChangeDrink_CoinFlip",
+            "value": 25
+          }
+        ],
+        [
+          {
+            "kind": "SelectGlass_ChangeDrink_CoinFlip",
+            "value": 10
+          }
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "gates": [
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "GiveDeltaAlcohol",
+            "value": null
+          },
+          {
+            "kind": "ClearCards",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "GiveDeltaAlcohol",
+            "value": null
+          },
+          {
+            "kind": "ClearCards",
+            "value": 1
+          }
+        ],
+        [
+          {
+            "kind": "GiveDeltaAlcohol",
+            "value": null
+          },
+          {
+            "kind": "ClearCards",
+            "value": 2
+          }
+        ],
+        [
+          {
+            "kind": "GiveDeltaAlcohol",
+            "value": null
+          },
+          {
+            "kind": "ClearCards",
+            "value": 3
+          }
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "gates": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "decay": null,
+      "effects": [
+        [
+          {
+            "kind": "ChangeOtherCardRandom",
+            "value": null
+          }
+        ],
+        [
+          {
+            "kind": "ChangeOtherCardRandom",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 25
+          }
+        ],
+        [
+          {
+            "kind": "ChangeOtherCardRandom",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "kind": "ChangeOtherCardRandom",
+            "value": null
+          },
+          {
+            "kind": "AddDrawCard",
+            "value": 100
+          }
+        ]
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "effects": [
+        {
+          "kind": "MultiplyGlassAlcohol",
+          "mult": 2
+        },
+        {
+          "kind": "MultiplyCostCoin",
+          "mult": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "effects": [
+        {
+          "kind": "MultiplyGlassAlcohol",
+          "mult": 3
+        },
+        {
+          "kind": "MultiplyCostCoin",
+          "mult": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_Chaser",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_HellSpiritus",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_InfernoSeven",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_Astakila",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "effects": [
+        {
+          "kind": "ChangeAllTricksRandom",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_SuddenDeath",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_BrainFog",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "effects": []
+    },
+    {
+      "id": 11,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_Armageddon",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "effects": [
+        {
+          "kind": "LockRandomTrickType",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "effects": [
+        {
+          "kind": "FamDrinkReducesAlcohol",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "effects": [
+        {
+          "kind": "OverkillOnlyFinish",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_Hangover",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "effects": [
+        {
+          "kind": "BlindShuffleTricks",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "effects": [
+        {
+          "kind": "PlayerMaxDownUnlessStronger",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "effects": [
+        {
+          "kind": "SealRandomTricks",
+          "mult": null
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "effects": [
+        {
+          "kind": "GA_FamSkillEffect_TrickTax",
+          "mult": null
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "DA_MainGameRule": {
+      "i": 4141,
+      "offset": 83767296,
+      "size": 1701,
+      "codec": 1,
+      "head": 4290,
+      "pos": 4290,
+      "length": 894,
+      "sha256": "25211bd482cecc431c034fc73c31fb59a9c233bac314315524b1e79a546ddf61"
+    },
+    "DA_GameLevel_01": {
+      "i": 1222,
+      "offset": 139841536,
+      "size": 657,
+      "codec": 1,
+      "head": 1208,
+      "pos": 1208,
+      "length": 322,
+      "sha256": "6a11320d70005a96ae4a4cfe70b6ef01736ee827270c430023bae8933f2d7a85"
+    },
+    "DA_GameLevel_02": {
+      "i": 912,
+      "offset": 127041536,
+      "size": 864,
+      "codec": 1,
+      "head": 1528,
+      "pos": 1528,
+      "length": 727,
+      "sha256": "37cba4f6b110b2eaa2918db70c1d528389212f075f8e26ce1cb9f24d448db510"
+    },
+    "DA_GameLevel_03": {
+      "i": 98,
+      "offset": 140253184,
+      "size": 1113,
+      "codec": 1,
+      "head": 2176,
+      "pos": 2176,
+      "length": 1108,
+      "sha256": "1fbcb3e94901ba3f740f2850aaa4c352b140f60ecc16cdea585b66b1fdf6be45"
+    },
+    "DA_GameLevel_04": {
+      "i": 5645,
+      "offset": 143790080,
+      "size": 1161,
+      "codec": 1,
+      "head": 2328,
+      "pos": 2328,
+      "length": 1404,
+      "sha256": "d52bb74f22da3e58eaab5d7d40b0d9bd921f4ef527d00aa20de4f6a6d26ce21c"
+    },
+    "DA_GameLevel_05": {
+      "i": 1556,
+      "offset": 133155664,
+      "size": 920,
+      "codec": 1,
+      "head": 1984,
+      "pos": 1984,
+      "length": 2322,
+      "sha256": "64ac9d6147328af6a51040f9cd036ecdc5c114a683ae43c468900147441769f1"
+    },
+    "DT_PlayerLevelStatus": {
+      "i": 1455,
+      "offset": 40544256,
+      "size": 674,
+      "codec": 1,
+      "head": 568,
+      "pos": 568,
+      "length": 823,
+      "sha256": "b144552251afc09356a2886b97245f2e004011eed24468fc7b50ebaf5fd1c530"
+    },
+    "DA_Drink_0010": {
+      "i": 5636,
+      "offset": 39280640,
+      "size": 880,
+      "codec": 0,
+      "head": 779,
+      "pos": 779,
+      "length": 97,
+      "sha256": "c3a02df8c9b4f5d38ee42741bbc40bbc6a7447fef8e2804ec2fb13e4c71ffc32"
+    },
+    "DA_Drink_0020": {
+      "i": 1442,
+      "offset": 41157760,
+      "size": 880,
+      "codec": 0,
+      "head": 779,
+      "pos": 779,
+      "length": 97,
+      "sha256": "730e9e12548021555d2476c6ea2aac2606a76c2dee83f6b7195373d6abbf8614"
+    },
+    "DA_Drink_0030": {
+      "i": 3868,
+      "offset": 54065792,
+      "size": 880,
+      "codec": 0,
+      "head": 775,
+      "pos": 775,
+      "length": 101,
+      "sha256": "8f82aec67f696be907c38565c67e6d427bf837d9c2bff69285d76055b98b4729"
+    },
+    "DA_Drink_0040": {
+      "i": 847,
+      "offset": 39311360,
+      "size": 884,
+      "codec": 0,
+      "head": 782,
+      "pos": 782,
+      "length": 98,
+      "sha256": "885aedfb3611d8f96b50ba60bb2ced20339f6cd73d54dfb04f5ab6e1c44d4a80"
+    },
+    "DA_Drink_0050": {
+      "i": 3828,
+      "offset": 54078496,
+      "size": 992,
+      "codec": 0,
+      "head": 886,
+      "pos": 886,
+      "length": 102,
+      "sha256": "4e94bcd9231a8d9271725e1e6f9639872ecf2625e9d0c10a221493b082217eea"
+    },
+    "DA_Drink_0060": {
+      "i": 5216,
+      "offset": 66593808,
+      "size": 989,
+      "codec": 0,
+      "head": 883,
+      "pos": 883,
+      "length": 102,
+      "sha256": "0b3f9b7cb909e08ae23ae36c01d4fdaa77c102777291bd117efe7038138e6d0f"
+    },
+    "DA_Drink_0070": {
+      "i": 1964,
+      "offset": 62982144,
+      "size": 988,
+      "codec": 0,
+      "head": 882,
+      "pos": 882,
+      "length": 102,
+      "sha256": "ebf54aa1ca222287bae802a23e7541c53531be2f6f894956e866b886702fefc7"
+    },
+    "DA_Drink_0080": {
+      "i": 1272,
+      "offset": 58738688,
+      "size": 982,
+      "codec": 0,
+      "head": 882,
+      "pos": 882,
+      "length": 96,
+      "sha256": "4085b68761901402380c2244596b9af730d69db160b341541dc4b42829afcf8f"
+    },
+    "DA_Drink_0090": {
+      "i": 452,
+      "offset": 61617184,
+      "size": 989,
+      "codec": 0,
+      "head": 883,
+      "pos": 883,
+      "length": 102,
+      "sha256": "9523bffd7552d76e9add85eec7c176dbdfd20bf86c8aa85aa73f57b8f68b5782"
+    },
+    "DA_Drink_0100": {
+      "i": 3645,
+      "offset": 64634880,
+      "size": 984,
+      "codec": 0,
+      "head": 877,
+      "pos": 877,
+      "length": 103,
+      "sha256": "0d80f0be6bf875da359e9740a8af1e2af1632ee9f4bae6b4f144f599222e4b56"
+    },
+    "DA_Drink_0110": {
+      "i": 3469,
+      "offset": 50873152,
+      "size": 989,
+      "codec": 0,
+      "head": 882,
+      "pos": 882,
+      "length": 103,
+      "sha256": "df101e83108773575c6639b280f92f4e78904a0cb5de16921d22395a4515d9ea"
+    },
+    "DA_Drink_0120": {
+      "i": 2861,
+      "offset": 64778672,
+      "size": 877,
+      "codec": 0,
+      "head": 776,
+      "pos": 776,
+      "length": 97,
+      "sha256": "01d6084c2949322b8ec50e0c569eb4d181d62b046c36f322e8faf3ce0ec9ea80"
+    },
+    "DA_SkillItemV2_0001": {
+      "i": 3993,
+      "offset": 20045824,
+      "size": 1046,
+      "codec": 1,
+      "head": 1911,
+      "pos": 1911,
+      "length": 390,
+      "sha256": "be35f84e0987b3b0f41fc0b92cd410bd47752bfe2e7a2a1409c16b11d7f478c7"
+    },
+    "DA_SkillItemV2_0002": {
+      "i": 201,
+      "offset": 39309312,
+      "size": 1224,
+      "codec": 1,
+      "head": 2455,
+      "pos": 2455,
+      "length": 402,
+      "sha256": "cbd0f196bde3518b100d3274a3e1b85085d1cc8f2595c7887f1686e0770e389f"
+    },
+    "DA_SkillItemV2_0003": {
+      "i": 3742,
+      "offset": 38717440,
+      "size": 1226,
+      "codec": 1,
+      "head": 2575,
+      "pos": 2575,
+      "length": 405,
+      "sha256": "40abfe31149ed8611ec58e6da99891e70654c8e717fc6144911f7f3bb340b522"
+    },
+    "DA_SkillItemV2_0004": {
+      "i": 1620,
+      "offset": 61616128,
+      "size": 1046,
+      "codec": 1,
+      "head": 1929,
+      "pos": 1929,
+      "length": 380,
+      "sha256": "322a54ed493aafcf679bc558a23e21168112b7060fc9228ba45a4ac7ae83d659"
+    },
+    "DA_SkillItemV2_0005": {
+      "i": 121,
+      "offset": 66592768,
+      "size": 1038,
+      "codec": 1,
+      "head": 1902,
+      "pos": 1902,
+      "length": 384,
+      "sha256": "39de185cda433bb3c546a220c5e6a3575e3cca79a48ac06d4138be90654a8eb6"
+    },
+    "DA_SkillItemV2_0006": {
+      "i": 4815,
+      "offset": 58736640,
+      "size": 1234,
+      "codec": 1,
+      "head": 2545,
+      "pos": 2545,
+      "length": 393,
+      "sha256": "b665fd34ed41249640e88a53c28da19275b3f421685528786f36c2c4302c681e"
+    },
+    "DA_SkillItemV2_0007": {
+      "i": 5567,
+      "offset": 50833808,
+      "size": 1152,
+      "codec": 1,
+      "head": 2284,
+      "pos": 2284,
+      "length": 380,
+      "sha256": "379b4bea73f15114c75a6854132a0b9ea1dc0fff18ead12c56b5b5b676f92f04"
+    },
+    "DA_SkillItemV2_0008": {
+      "i": 4899,
+      "offset": 54077440,
+      "size": 1050,
+      "codec": 1,
+      "head": 1939,
+      "pos": 1939,
+      "length": 380,
+      "sha256": "72ca0536dbe3a8e949325af936c24d03f22d1a70573dc3c4389902c7280e2150"
+    },
+    "DA_SkillItemV2_0009": {
+      "i": 4611,
+      "offset": 62980096,
+      "size": 1168,
+      "codec": 1,
+      "head": 2486,
+      "pos": 2486,
+      "length": 384,
+      "sha256": "eef941a01b98bc9bc4b86d35f796eb87628e62ee5cee869a3614f5c32b559ecd"
+    },
+    "DA_SkillItemV2_0010": {
+      "i": 0,
+      "offset": 64632832,
+      "size": 1252,
+      "codec": 1,
+      "head": 2539,
+      "pos": 2539,
+      "length": 392,
+      "sha256": "d90c5397c6236476a8ce443074e3306e28427e08b8bdd63a15e0f52db33f40f1"
+    },
+    "DA_FamSkillItem_0001": {
+      "i": 2504,
+      "offset": 39661568,
+      "size": 605,
+      "codec": 1,
+      "head": 843,
+      "pos": 843,
+      "length": 181,
+      "sha256": "c689cbad035419bb6a91c478a62f831f56643dedce340cb1e5127e532f5e45a9"
+    },
+    "DA_FamSkillItem_0002": {
+      "i": 4204,
+      "offset": 155497856,
+      "size": 604,
+      "codec": 1,
+      "head": 843,
+      "pos": 843,
+      "length": 181,
+      "sha256": "0c77863095e857f078466dface4fd52fdb2c03ee310d6bccc215992dca8daaaf"
+    },
+    "DA_FamSkillItem_0003": {
+      "i": 1083,
+      "offset": 140331920,
+      "size": 620,
+      "codec": 1,
+      "head": 866,
+      "pos": 866,
+      "length": 177,
+      "sha256": "459af887d0f944f51c58aba9c11e162a90e58525ab328e995fa78c3ac3dc392d"
+    },
+    "DA_FamSkillItem_0004": {
+      "i": 3422,
+      "offset": 140308480,
+      "size": 629,
+      "codec": 1,
+      "head": 871,
+      "pos": 871,
+      "length": 177,
+      "sha256": "00df79d9fcc9d866f4973a8819be91fdd28827221a286553f2471199c42286ac"
+    },
+    "DA_FamSkillItem_0005": {
+      "i": 4308,
+      "offset": 133386416,
+      "size": 627,
+      "codec": 1,
+      "head": 872,
+      "pos": 872,
+      "length": 183,
+      "sha256": "c6ca2807d717023fc8c01b3eecf4d9aa5ff2a131de793966ef14a7f8f2ed1e5d"
+    },
+    "DA_FamSkillItem_0006": {
+      "i": 850,
+      "offset": 89823232,
+      "size": 658,
+      "codec": 1,
+      "head": 948,
+      "pos": 948,
+      "length": 205,
+      "sha256": "408e50d4514cf2384f9975956ffbd8a6f9b4ef7b89dad5225217bdd703a96539"
+    },
+    "DA_FamSkillItem_0007": {
+      "i": 968,
+      "offset": 140260272,
+      "size": 915,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 183,
+      "sha256": "39d0b14be1ab63c24db5f3d7774ec822f6a4f3557e78443a234283de02e047e0"
+    },
+    "DA_FamSkillItem_0008": {
+      "i": 4730,
+      "offset": 92801904,
+      "size": 625,
+      "codec": 1,
+      "head": 871,
+      "pos": 871,
+      "length": 177,
+      "sha256": "a699ad8eb5f38eb77a435178970c53618ece82471f7f98cbc6bc5bc3cef60f89"
+    },
+    "DA_FamSkillItem_0009": {
+      "i": 3904,
+      "offset": 118609920,
+      "size": 619,
+      "codec": 1,
+      "head": 868,
+      "pos": 868,
+      "length": 177,
+      "sha256": "e0867140230b3e54dbf8c85c335c4ebedd9b360e3fa7dc29c5577ea41fd4af60"
+    },
+    "DA_FamSkillItem_0010": {
+      "i": 5772,
+      "offset": 87662592,
+      "size": 697,
+      "codec": 0,
+      "head": 520,
+      "pos": 520,
+      "length": 173,
+      "sha256": "d5ec7ac111de77781b7fec564c75b0258df83196073f18475b75deaf25f37520"
+    },
+    "DA_FamSkillItem_0011": {
+      "i": 4326,
+      "offset": 118566912,
+      "size": 626,
+      "codec": 1,
+      "head": 869,
+      "pos": 869,
+      "length": 177,
+      "sha256": "39948fc0a79edfd5a3723adb7b5121d51f24d7c5a6ff2319146a6a13fa0447dc"
+    },
+    "DA_FamSkillItem_0012": {
+      "i": 284,
+      "offset": 140152832,
+      "size": 909,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 177,
+      "sha256": "3954e2a11351c4c07a2c6e97972a1d151b88968485222dc03dc6e80ed4f5acfc"
+    },
+    "DA_FamSkillItem_0013": {
+      "i": 2595,
+      "offset": 137414656,
+      "size": 909,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 177,
+      "sha256": "3d0874a74076ec9d52b13afec642b9e3a2b37766d03cece4613576b611980932"
+    },
+    "DA_FamSkillItem_0014": {
+      "i": 4252,
+      "offset": 147137616,
+      "size": 897,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 165,
+      "sha256": "7fbbc7e4179e513358428262bb606d151574fb87441a9d55e7bda21008e9ce9f"
+    },
+    "DA_FamSkillItem_0015": {
+      "i": 348,
+      "offset": 127996784,
+      "size": 626,
+      "codec": 1,
+      "head": 867,
+      "pos": 867,
+      "length": 177,
+      "sha256": "3fb3af938adc17fce2a0a9b5da04894c2ced139dac5b9c6089f0fb69a23ac737"
+    },
+    "DA_FamSkillItem_0016": {
+      "i": 4276,
+      "offset": 128159744,
+      "size": 898,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 166,
+      "sha256": "ee7f99d6e8637f609ab20b56e157a72a4c7bc4c49d341e64db8c2ccbe9709749"
+    },
+    "DA_FamSkillItem_0017": {
+      "i": 3652,
+      "offset": 143757728,
+      "size": 897,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 165,
+      "sha256": "82ba432be6082257b8503cfff5751ac7140e97b7c8024f51d233f3c8adbe285e"
+    },
+    "DA_FamSkillItem_0018": {
+      "i": 81,
+      "offset": 147536288,
+      "size": 894,
+      "codec": 0,
+      "head": 718,
+      "pos": 718,
+      "length": 162,
+      "sha256": "49de73dd4c12e15fa7b9c1ef8ccc167609b5a1e3e91385731314d254d088bbdd"
+    },
+    "DA_FamSkillItem_0019": {
+      "i": 5233,
+      "offset": 145145008,
+      "size": 624,
+      "codec": 1,
+      "head": 867,
+      "pos": 867,
+      "length": 177,
+      "sha256": "ecdcec597ff78595701c776e10f421a2046e1272f244f56700c15f7352eb9de8"
+    }
+  }
+}

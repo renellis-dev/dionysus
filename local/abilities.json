@@ -1,0 +1,256 @@
+{
+  "index": "00c693216ea657fa7c85bc3e63359ff469732ec37c39747533037f641e71d212",
+  "requirements": {
+    "5": {
+      "special": 1,
+      "disabled": true
+    },
+    "6": {
+      "drink": 120,
+      "percent": 50
+    },
+    "7": {
+      "special": 2
+    },
+    "10": {
+      "disabled": true
+    },
+    "16": {
+      "disabled": true
+    }
+  },
+  "modifiers": {
+    "3": {
+      "transforms": [
+        [
+          2,
+          null,
+          30,
+          30
+        ]
+      ],
+      "temp": [
+        30
+      ]
+    },
+    "4": {
+      "transforms": [
+        [
+          1,
+          1,
+          40,
+          20
+        ],
+        [
+          0,
+          10,
+          40,
+          100
+        ]
+      ]
+    },
+    "6": {
+      "transforms": [
+        [
+          0,
+          20,
+          120,
+          100
+        ]
+      ]
+    },
+    "8": {
+      "allowed": [
+        5,
+        9
+      ],
+      "temp": [
+        40
+      ]
+    },
+    "9": {
+      "extraGate": 20
+    },
+    "11": {
+      "transforms": [
+        [
+          1,
+          1,
+          40,
+          100
+        ],
+        [
+          1,
+          0,
+          30,
+          100
+        ]
+      ]
+    },
+    "19": {
+      "tax": 100
+    }
+  },
+  "offsets": {
+    "101": -1,
+    "102": -2,
+    "103": -3,
+    "104": -4,
+    "201": 1,
+    "202": 2,
+    "203": 3,
+    "204": 4
+  },
+  "assets": {
+    "GA_FamSkillEffect_Chaser": {
+      "i": 3347,
+      "offset": 140331008,
+      "size": 906,
+      "codec": 0,
+      "head": 712,
+      "pos": 712,
+      "length": 104,
+      "sha256": "51a78207aec1a871f5502cfee0d3fd2ddf60b5ea955fd47b3084ab000f499b71"
+    },
+    "GA_FamSkillEffect_HellSpiritus": {
+      "i": 2449,
+      "offset": 140307168,
+      "size": 1024,
+      "codec": 0,
+      "head": 808,
+      "pos": 808,
+      "length": 104,
+      "sha256": "23b55296bf4787d9121137ee7830521664919f9dff3695d2766138cfaf17cc4e"
+    },
+    "GA_FamSkillEffect_Astakila": {
+      "i": 2244,
+      "offset": 89821968,
+      "size": 967,
+      "codec": 0,
+      "head": 800,
+      "pos": 800,
+      "length": 104,
+      "sha256": "73d8c9ca97e21419893dde144047b7e5695f2b666790d32a471142046a36a405"
+    },
+    "GA_FamSkillEffect_SuddenDeath": {
+      "i": 827,
+      "offset": 92801024,
+      "size": 872,
+      "codec": 0,
+      "head": 720,
+      "pos": 720,
+      "length": 104,
+      "sha256": "302e43c4820063011164e8f2b69990ab0d63cc24cd927ed7d14404866d88e1aa"
+    },
+    "GA_FamSkillEffect_BrainFog": {
+      "i": 4807,
+      "offset": 118608816,
+      "size": 752,
+      "codec": 0,
+      "head": 632,
+      "pos": 632,
+      "length": 104,
+      "sha256": "b8c9c55517489c3f5608e25d8b9c405bd59338ac9795a3b3aac2f281922f9eff"
+    },
+    "GA_FamSkillEffect_Armageddon": {
+      "i": 2045,
+      "offset": 118566144,
+      "size": 555,
+      "codec": 1,
+      "head": 808,
+      "pos": 808,
+      "length": 104,
+      "sha256": "7063f33ba400c2ec493fa0131569dbdfc6f5c70baf90d49e7436414ab18093ae"
+    },
+    "GA_FamSkillEffect_TrickTax": {
+      "i": 14,
+      "offset": 145144256,
+      "size": 752,
+      "codec": 0,
+      "head": 632,
+      "pos": 632,
+      "length": 104,
+      "sha256": "db46d503bd0cae62853160fe10cea7fed19c193eeecd243f1f705c37462341c2"
+    },
+    "DA_SkillItemV2_0101": {
+      "i": 1578,
+      "offset": 49125376,
+      "size": 1021,
+      "codec": 0,
+      "head": 823,
+      "pos": 823,
+      "length": 184,
+      "sha256": "b78db6b272fd1185be9a01a29678102b7cc95639f919e440a819ccf3d99bd335"
+    },
+    "DA_SkillItemV2_0102": {
+      "i": 1399,
+      "offset": 50832096,
+      "size": 1021,
+      "codec": 0,
+      "head": 823,
+      "pos": 823,
+      "length": 184,
+      "sha256": "65f209999d6d1d029eb95dc733204e8d6fd6f932bbb1490a5e7040f505682feb"
+    },
+    "DA_SkillItemV2_0103": {
+      "i": 1456,
+      "offset": 50395216,
+      "size": 1021,
+      "codec": 0,
+      "head": 823,
+      "pos": 823,
+      "length": 184,
+      "sha256": "bcf1fa2afc90fc5fcfcb100ebc754247906f535da41856d9f78c0c3f0ef523cd"
+    },
+    "DA_SkillItemV2_0104": {
+      "i": 4651,
+      "offset": 49126400,
+      "size": 1021,
+      "codec": 0,
+      "head": 823,
+      "pos": 823,
+      "length": 184,
+      "sha256": "e1f63ddfc1ff0dee0f622dafcb7a57b7a22cd7a8af6d30e70b348051a49e8ad1"
+    },
+    "DA_SkillItemV2_0201": {
+      "i": 5948,
+      "offset": 109903872,
+      "size": 1019,
+      "codec": 0,
+      "head": 821,
+      "pos": 821,
+      "length": 184,
+      "sha256": "11c306b10eac844fc4907b31f2973352330da28bf938898bb7a9eb61343e2a90"
+    },
+    "DA_SkillItemV2_0202": {
+      "i": 5101,
+      "offset": 134705152,
+      "size": 1019,
+      "codec": 0,
+      "head": 821,
+      "pos": 821,
+      "length": 184,
+      "sha256": "32dd215f1b86f92b64cd130c477a2f02eb2ba0f5c44e09145dd78bffaaa01ec3"
+    },
+    "DA_SkillItemV2_0203": {
+      "i": 2168,
+      "offset": 120657920,
+      "size": 1019,
+      "codec": 0,
+      "head": 821,
+      "pos": 821,
+      "length": 184,
+      "sha256": "07e18a17911d436694d5affb71ab4b9569069674db791f4c7031d12660663333"
+    },
+    "DA_SkillItemV2_0204": {
+      "i": 3874,
+      "offset": 127993856,
+      "size": 1019,
+      "codec": 0,
+      "head": 821,
+      "pos": 821,
+      "length": 184,
+      "sha256": "bff0142cbd41c44663b4ca0d8273428f4ac542d5678ae24ae31762513690dcbe"
+    }
+  }
+}

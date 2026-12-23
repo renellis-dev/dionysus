@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' data: blob:">
+  <title>狄俄尼索斯</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="renderer.js"></script>
+</head>
+<body>
+  <section id="stage" aria-label="狄俄尼索斯">
+    <span class="badge" hidden></span>
+    <div id="portrait"><canvas></canvas></div>
+    <canvas id="cutin" hidden></canvas><strong id="cutTitle"></strong>
+  </section>
+
+  <div id="bubble">
+    <span id="announcement" aria-live="polite" aria-atomic="true"></span>
+    <p id="speech" aria-hidden="true"></p><p id="echo" aria-hidden="true"></p>
+    <svg class="tail" viewBox="0 0 28 22" aria-hidden="true"><path d="M2 0C9 7 15 13 25 20 18 12 16 6 17 0"/></svg>
+  </div>
+  <p id="modelFault" hidden>人物暂时无法显示，文字建议照常。</p>
+
+  <main id="card" data-state="idle">
+    <p id="note" hidden></p>
+    <section id="drawer" hidden>
+      <header><span id="round">狄俄尼索斯</span><span id="phase"></span><span id="mood">清醒</span><span id="react"></span></header>
+      <dl>
+        <dt class="d">备选</dt><dd class="d" id="backup">—</dd>
+        <dt class="d">理由</dt><dd id="reason">正在准备。</dd>
+      </dl>
+      <p id="quoteNote" hidden></p>
+      <p id="unverified" hidden>存档进度未确认：蜡烛、等级和解锁按默认值估算，建议可能偏保守或偏激进。</p>
+      <p id="cause" hidden></p>
+      <p id="live" hidden></p>
+    </section>
+    <div id="obi" aria-live="polite">
+      <span id="swipe" aria-hidden="true"><svg viewBox="0 0 200 46" preserveAspectRatio="none"><path/></svg></span>
+      <strong id="recommend">狄俄尼索斯</strong>
+      <span id="where"></span>
+      <span id="odds"><b id="survival" title="策略走到下一次饮酒结算时未单独败北的概率，同醉计为存活">—</b><small id="scope">至下次结算 · 同醉计活</small></span>
+    </div>
+  </main>
+
+  <nav id="devbar" hidden>
+    <button id="play" title="播放或暂停" aria-label="播放或暂停"><svg viewBox="0 0 24 24"><path id="playIcon" d="M8 5l11 7-11 7Z"/></svg></button>
+    <button id="next" title="下个决策" aria-label="下个决策"><svg viewBox="0 0 24 24"><path d="M5 5l11 7-11 7ZM18 5v14"/></svg></button>
+    <input id="seek" aria-label="回放进度" type="range" min="0" max="1000" value="0">
+    <time id="time">00:00</time>
+    <button id="speed" title="切换回放速度">1×</button>
+    <button id="settings" title="日志与策略" aria-label="日志与策略" aria-expanded="false" aria-controls="devpanel"><svg viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2"/><circle cx="14" cy="17" r="2"/></svg></button>
+    <div id="devpanel" hidden>
+      <label>日志<select id="file"></select></label>
+      <label>策略<select id="policy"><option value="E">普通 · E</option><option value="H3">加浓 · H3（1.0.2）</option><option value="H2">加浓 · H2（旧回放）</option></select></label>
+    </div>
+  </nav>
+
+  <div id="menu" role="menu" hidden>
+    <div class="row"><span>人物大小</span><span class="seg" id="scales">
+      <button data-scale="0.75" role="menuitemradio">75</button><button data-scale="1" role="menuitemradio">100</button><button data-scale="1.25" role="menuitemradio">125</button><button data-scale="1.5" role="menuitemradio">150</button>
+    </span></div>
+    <button data-cmd="pin" role="menuitemcheckbox" aria-checked="false">固定展开详情<svg class="check" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></button>
+    <button data-cmd="quiet" role="menuitemcheckbox" aria-checked="false">收起醉话<svg class="check" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></button>
+    <button data-cmd="lock" role="menuitem">鼠标穿透<kbd id="keyX">Alt X</kbd></button>
+    <button data-cmd="hide" role="menuitem">暂时隐藏<kbd id="keyH">Alt H</kbd></button>
+    <div id="extra"><hr>
+    <button data-cmd="retry" id="retry" role="menuitem" hidden>重新连接</button>
+    <button data-cmd="launch" id="launch" role="menuitem" hidden>从 Steam 启动游戏</button>
+    <div class="row" id="sources" hidden><span>来源</span><span class="seg">
+      <button data-source="live" role="menuitemradio">实机</button><button data-source="follow" role="menuitemradio">跟读</button><button data-source="replay" role="menuitemradio">回放</button>
+    </span></div>
+    </div>
+    <hr>
+    <button data-cmd="quit" role="menuitem">退出</button>
+  </div>
+</body>
+</html>
