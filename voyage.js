@@ -44,8 +44,8 @@ function makeVoyage(db,ab,souls){
   const heavenWaterTurn=s=>s.options.heavenBase102 ? (has(s,1)||has(s,2))
     : (s.options.heavenWaterBase && has(s,1) && !has(s,3) && !has(s,11));
   const proof=(s,id,i)=>(s.options.heavenBase102 ? (id===30||id===40) : id===30)
-    && s.boost[i]===1 && (s.heavenWaterMask & (1<<i)) && heavenWaterTurn(s)
-    ?plain(s,id):scaled(s,id,s.boost[i]||1);
+    && (s.boost[i]===1||s.options.transformedBoost102) && (s.heavenWaterMask & (1<<i)) && heavenWaterTurn(s)
+    ?Math.min(99,plain(s,id)*(s.boost[i]||1)):scaled(s,id,s.boost[i]||1);
   function config(opts={}){
     const rules=opts.rules??'v6';
     if(!['v5','v6'].includes(rules))throw Error('未知规则集');
@@ -64,13 +64,18 @@ function makeVoyage(db,ab,souls){
     options.kissReport=!!opts.kissReport;
     // R2 experiments are opt-in. Keep even the serialized v6 defaults unchanged.
     if(opts.asta102===true)options.asta102=true;
+    // Title-menu "99 Showdowns in Hell" (level asset 5). Always uses HardModifiers. No round skipping here.
+    if(opts.challenge===true){
+      if(!options.hard)throw Error('99 场挑战固定为加浓');
+      options.challenge=true;
+    }
     if(opts.swapReoffer===true)options.swapReoffer=true;
     if(opts.doubleCoins===true)options.doubleCoins=true;
     if(opts.blessReveal===true)options.blessReveal=true;
     if(opts.rabbitCoins===true)options.rabbitCoins=true;
     for(const k of ['fanTrickFreeReroll','effectiveRackReward','tripleRackCoins','scaleWater','blindHeaven',
       'scaledTrickTax','heavenWaterBase','specialWeights102','immediateReset','kissReport102','heavenBase102',
-      'tripleMatchCoins','blessedBaseDraw','hangoverExcludeBadBuzz','coolOffEnd06','end05Achieved'])
+      'tripleMatchCoins','blessedBaseDraw','hangoverExcludeBadBuzz','coolOffEnd06','end05Achieved','transformedBoost102'])
       if(opts[k]===true)options[k]=true;
     if(opts.baseFree===2||opts.baseFree===3)options.baseFree=opts.baseFree;
     if(Array.isArray(opts.coinByRank)&&opts.coinByRank.length===4&&opts.coinByRank.every(p=>Number.isFinite(p)&&p>=0&&p<=1))
@@ -100,6 +105,8 @@ function makeVoyage(db,ab,souls){
       resetSearch(state,0);
       state.pendingTrip=null;
     }
+    // asm102 4e11c8f: highest started internal level loads as at least 1.
+    if(options.challenge){Object.assign(state,{ch:5,coins:300,topInternal:1,table:1});Object.assign(state,spec(state))}
     return state;
   }
   const priceSoul=(s,d)=>d.family==='Ice'&&s.options.freeIce?0:d.cost;
@@ -114,9 +121,10 @@ function makeVoyage(db,ab,souls){
       for(const k of d.cardIds||[])ranks[k]=Math.max(ranks[k],d.cardRank);
     }
     if(s.options.fragment120&&s.fragment)unlocked.push(120);
-    const round=db.levels[s.ch-1].rounds[Math.min(s.wins,2)];
+    const rounds=db.levels[s.ch-1].rounds,round=rounds[Math.min(s.wins,rounds.length-1)];
     const final=s.ch===4?(s.options.finalLimit??1):1;
-    const limit=Math.round(round.limit*(s.options.hard?db.hardMultiplier:1)*final);
+    // Truncated: live 99-match rounds 2 and 4 showed 10 and 13 (7 and 9 x1.5), 2026-12-24.
+    const limit=Math.floor(round.limit*(s.options.hard?db.hardMultiplier:1)*final);
     if(s.ch>=3&&s.options.lateHandLoss)hand=Math.max(1,hand-s.options.lateHandLoss);
     return {cap:Math.max(1,Math.min(99,cap)-s.matchLoss),maxHand:hand,free,offset,extra,income,unlocked,ranks,limit};
   }
@@ -134,6 +142,8 @@ function makeVoyage(db,ab,souls){
   }
   function eligible(s,d,won){
     if(d.cat!=='Common'&&s.owned.includes(d.key))return false;
+    // asm102 4e2f677: skips level, special-drink and tip checks, but never offers a soul that grants a key item.
+    if(s.options.challenge)return d.cat!=='Special'&&!!d.loss!==won&&(!d.parent||s.owned.some(k=>k.toUpperCase()===d.parent));
     if(d.cat==='Special')return won&&d.chapter===s.ch&&s.wins>=d.needWins;
     if(!!d.loss===won||d.tip&&!s.tip)return false;
     if(d.parent&&!s.owned.some(k=>k.toUpperCase()===d.parent))return false;
@@ -205,6 +215,13 @@ function makeVoyage(db,ab,souls){
     if(ch!==s.ch){s.ch=ch;s.wins=0;s.attempt=0;if(ch===3)s.keys=[]}
     if(s.options.rabbitCoins)s.rabbits=[];
     s.room=false;s.offers=[];s.matchLoss=0;Object.assign(s,spec(s));
+    if(s.options.challenge){
+      // asm102 4e06a20, 4e0add0. The first match at a new internal level uses chapter 4's rules. A real
+      // loss clears that flag (4defd13); a tie restarts inside the match and never comes back through here.
+      const x=db.levels[4].rounds[Math.min(s.wins,98)];
+      s.table=x.internal>=2&&x.internal>s.topInternal?4:x.table;
+      s.topInternal=Math.max(s.topInternal,x.internal);
+    }
     s.me=s.foe=s.gauge=s.earned=+bar;s.kiss=false;s.turn=s.restarts=s.tick=0;s.hand=[];s.rules=[];s.sealed=[];
     if(r.at)r=r.at(s);
     for(let i=0;i<db.players[s.level-1].initial;i++)s.hand.push(baseDraw(s.hand,r(1,i)));
@@ -214,7 +231,7 @@ function makeVoyage(db,ab,souls){
     startTurn(s,r);
   }
   function poolRules(s,force=false){
-    const level=db.levels[s.ch-1],f=s.foe/s.limit;
+    const level=db.levels[(s.options.challenge?s.table:s.ch)-1],f=s.foe/s.limit;
     // 1.0.2 HardModifiers waive only the alcohol check for #6.
     const asta102=s.options.asta102&&s.options.hard;
     const ok=id=>{
@@ -335,7 +352,8 @@ function makeVoyage(db,ab,souls){
   // Measured on active racks, once per turn even for a pair of rules.
   const freeRack=s=>s.free+Number(!!s.options.fanTrickFreeReroll&&s.phase!=='offer'&&s.rules.length>0);
   function costRack(s){
-    const quote=Math.max(0,s.used+1-freeRack(s))*(db.levels[s.ch-1].reroll??10)*multi(s);
+    const level=db.levels[s.options.challenge?4:s.ch-1],base=s.options.challenge&&level.rounds[Math.min(s.wins,98)].reroll||(level.reroll??10);
+    const quote=Math.max(0,s.used+1-freeRack(s))*base*multi(s);
     return s.ch===4&&s.options.finalRack?Math.round(quote*s.options.finalRack):quote;
   }
   // Only rule 1 has uncapped payouts. C338/C708 show 33 on the
@@ -544,7 +562,8 @@ function makeVoyage(db,ab,souls){
     if(won){
       s.wins++;s.clears++;s.attempt=0;
       if(s.ch===3&&s.wins===3)s.keys=['silver','gold'];
-      if(s.kiss)s.fragment=true;
+      if(s.kiss&&!s.options.challenge)s.fragment=true;
+      if(s.options.challenge&&s.wins>=99)return end(s,'clear');
       s.room=over&&(s.ch===3&&s.wins!==3||s.ch===4&&s.wins<3);
       if(s.ch===4&&s.wins>=3)return end(s,'clear');
     }else s.attempt++;

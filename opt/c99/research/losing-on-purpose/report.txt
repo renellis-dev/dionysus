@@ -1,0 +1,9 @@
+positions 800 from 2459 runs
+positions 800 mean reach-17: lose/normal 0.9993 safe/normal 0.9986 lose/ch4 0.9926 safe/ch4 0.9944
+extra losses 1.11 1.04 1.14 1.07
+PRIMARY normal retry: lose-safe    +0.0007 [+0.0004, +0.0010]
+PRIMARY ch4 retry: lose-safe       -0.0018 [-0.0028, -0.0009]
+run value normal                   +0.0006 [+0.0003, +0.0009]
+run value ch4                      -0.0020 [-0.0029, -0.0011]
+difference of differences          +0.0024 [+0.0016, +0.0033]
+net prefers lose in 618 of 800

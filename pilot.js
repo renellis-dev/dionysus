@@ -208,7 +208,7 @@ function makePilot(V,predictLife,stopRack,openingRisk,tripRisk,hardRisk,chooseOf
            let v=child.value;
            if(k==='R'){
              const relief=q.me-o.s.me,loss=q.cap-o.s.cap;
-             const penalty=loss*(opts.conserve&&q.ch<4?(q.lp?110:18):route&&q.ch<4?5.2:2.8);
+             const penalty=loss*(opts.capValue?opts.capValue(q):opts.conserve&&q.ch<4?(q.lp?110:18):route&&q.ch<4?5.2:2.8);
              if(plan){
                if(v>45)v-=penalty;
                else v+=Math.min(relief,8)*.5+(room(q)<5?6:0)-penalty-(room(q)>9?9:0);
@@ -260,10 +260,11 @@ function makePilot(V,predictLife,stopRack,openingRisk,tripRisk,hardRisk,chooseOf
            if(opts.hardLife&&q.ch===1&&q.level<3)u-=opts.hardLife*hardRisk(q,a,o);
            if(protectOpening(q,opts)&&o.result==='continue')
              u-=opts.hardCarry*hardRisk(q,a,o,1)+350*openingRisk(q,o);
+           if(opts.openMatch&&q.ch===1&&o.result==='continue')u-=opts.openMatch*opts.matchRisk(q,a,o);
            // On hard H1, an immediate loss has unit match risk.
            if(opts.hardFinal&&q.ch===4){
              if(o.result==='loss')u-=opts.hardFinal;
-             if(o.result==='continue')u-=opts.hardFinal*tripRisk(q,a,o);
+             if(o.result==='continue')u-=opts.hardFinal*(opts.matchRisk||tripRisk)(q,a,o);
            }else if(opts.tripValue&&o.result==='continue')u-=opts.tripValue*tripRisk(q,a,o);
            if(opts.leaf)u=opts.leaf(q,a,o,u,opts);
            if(id!==undefined)leaves.set(id,u);
